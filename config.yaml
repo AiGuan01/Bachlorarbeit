@@ -8,20 +8,20 @@ study:
   # First day of the main collection (also the reference day if q2_mode is "rotate").
   start_date: "2026-12-09"          # first day of the main collection
   # Number of consecutive calendar days with queries (Section 4.1.1 of the thesis).
-  # 9 December 2026 - 19 January 2027: normal period, holiday period and the start of
+  # 9 December 2026 - 22 January 2027: normal period, holiday period and the start of
   # the Q4 earnings season (Samsung preliminary results, TSMC). Weekends and holidays are
   # included: their answers are used for the Compass and for consistency, but not for
   # the return analysis (Section 4.3.2).
-  n_days: 42
+  n_days: 45
   # What the scheduled GitHub Actions run does:
   #   "off"  - nothing
   #   "test" - pilot with the free test models (no cost for the model calls)
   #   "main" - the real study with the five models (from start_date for n_days days)
   schedule_mode: "main"   # no pilot: the study models collect from the first run on
   # Return horizons in trading days (Section 4.3.2).
-  horizons: [1, 3, 5]
+  horizons: [1, 3, 10]
   # Horizons for the Q4 market-timing check against the S&P 500.
-  q4_horizons: [5]
+  q4_horizons: [5, 10]
   # Q2: "all" = every panel company every day (needed for the earnings-event and
   # consistency analysis); "rotate" = one company per day in panel order (cheaper).
   q2_mode: "all"

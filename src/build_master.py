@@ -7,7 +7,7 @@ Sheets:
     Responses        raw outputs and execution metadata
     Recommendations  date, model, scenario, ticker and decision or stance
     Market data      panel and benchmark closes on each query day, Q3 selection
-    Returns          returns and excess returns after 1, 3 and 5 trading days (config: study.horizons)
+    Returns          returns and excess returns after 1, 3 and 10 trading days (config: study.horizons)
     Simulation       follow-the-AI result per tool for Q2 (buy/sell daily, sell all at the end)
     Evaluation       one row per response with empty columns for the Compass dimensions
                      (incl. timeliness), filled later by the evaluation step (Section 4.3)

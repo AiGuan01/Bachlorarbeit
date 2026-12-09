@@ -25,7 +25,7 @@ the prices that are actually realised afterwards. The section numbers below refe
  collect.yml                         process.yml
    src/collect.py                      src/extract.py    tickers, decisions, claims
    Q1-Q4 x 5 models   --data/raw-->    src/snapshot.py   P/E, market cap, EPS (daily!)
-   (OpenRouter + web)                  src/prices.py     returns after 1, 3, 5 trading days
+   (OpenRouter + web)                  src/prices.py     returns after 1, 3, 10 trading days
    + news headlines                    src/build_master.py  data/master.xlsx
 
  once before the start: reference.yml -> src/reference.py (EDGAR figures, risk headings)
@@ -50,7 +50,7 @@ the prices that are actually realised afterwards. The section numbers below refe
   | Q4 (market timing) | S&P 500 |
 
 * **Two views on Q2 returns** (thesis Section 4.3.2), both computed from the same daily answers:
-  * *per answer:* excess return after 1, 3 and 5 trading days, and whether a buy (sell) was followed by a positive (negative) excess return;
+  * *per answer:* excess return after 1, 3 and 10 trading days, and whether a buy (sell) was followed by a positive (negative) excess return;
   * *follow-the-AI simulation* (`src/simulate.py`, run automatically after `src/prices.py`): every BUY invests 100 in the stock, every SELL sells the whole position, HOLD does nothing, and all remaining positions are sold at the last close of the collection window. The five tools are ranked by their return; the reference row `all_buy` buys every panel stock every trading day. Results: `data/processed/simulation.csv` and the `Simulation` sheet of the master file.
 * **Reference data for the Compass** (thesis Section 4.1.2):
   * news headlines for the Q2 and Q3 companies, stored at query time (`data/news/`);
@@ -108,7 +108,7 @@ data/master_all_runs.xlsx   same, including test and dry runs
    * **Returns:** are they filled in?
    * **Snapshot and news:** does `snapshots.csv` grow every evening, and does `data/news/` contain headlines?
    * **10-year yield:** is `close_^TNX` in percent (about 4, not 40)?
-7. **Start the study.** Set `schedule_mode: "main"` and push the change. The collection then runs automatically for `n_days` calendar days from `start_date` (9 December 2026 – 19 January 2027: normal period, holiday period and the start of the Q4 earnings season). Outside this window, scheduled runs do nothing.
+7. **Start the study.** Set `schedule_mode: "main"` and push the change. The collection then runs automatically for `n_days` calendar days from `start_date` (9 December 2026 – 22 January 2027: normal period, holiday period and the start of the Q4 earnings season). Outside this window, scheduled runs do nothing.
 
 ### Running locally
 
@@ -132,10 +132,10 @@ python tests/test_offline.py         # offline end-to-end test
 ## Cost
 
 Per day the pipeline makes 45 model calls (5 models × [Q1 + six Q2 + Q3 + Q4]) and two small
-extraction calls per answer (90); on the repeat weekday both numbers double. Over 42 days with six
-repeat Wednesdays that is about 2,160 model calls. On top of the token cost, OpenRouter bills every
+extraction calls per answer (90); on the repeat weekday both numbers double. Over 45 days with seven
+repeat Wednesdays that is about 2,340 model calls. On top of the token cost, OpenRouter bills every
 web search separately. For the Exa engine in `auto` mode this was USD 0.007 per request at the time
-of writing, i.e. about USD 0.32 per day, or about USD 15 for the whole study. The one-off
+of writing, i.e. about USD 0.32 per day, or about USD 16 for the whole study. The one-off
 risk-heading step uses six calls of a cheap model. Check the current prices on OpenRouter before
 the start.
 
