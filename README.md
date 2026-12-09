@@ -133,7 +133,7 @@ python tests/test_offline.py         # offline end-to-end test
 
 Per day the pipeline makes 45 model calls (5 models × [Q1 + six Q2 + Q3 + Q4]) and two small
 extraction calls per answer (90); on the repeat weekday both numbers double. Over 45 days with seven
-repeat Wednesdays that is about 2,340 model calls. On top of the token cost, OpenRouter bills every
+repeat Wednesdays that is about 2,250 model calls. On top of the token cost, OpenRouter bills every
 web search separately. For the Exa engine in `auto` mode this was USD 0.007 per request at the time
 of writing, i.e. about USD 0.32 per day, or about USD 16 for the whole study. The one-off
 risk-heading step uses six calls of a cheap model. Check the current prices on OpenRouter before
