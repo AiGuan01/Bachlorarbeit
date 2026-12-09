@@ -19,6 +19,9 @@ REPO = Path(__file__).resolve().parents[1]
 tmp = Path(tempfile.mkdtemp())
 shutil.copytree(REPO, tmp / "repo", ignore=shutil.ignore_patterns("data", ".git", "__pycache__"))
 sys.path.insert(0, str(tmp / "repo"))
+# the test days (November 2026) lie before the real study window: move the window for the test
+_cfg = (tmp / "repo" / "config.yaml").read_text().replace('start_date: "2026-12-09"', 'start_date: "2026-11-02"')
+(tmp / "repo" / "config.yaml").write_text(_cfg)
 
 from src import common, marketdata  # noqa: E402
 
@@ -112,9 +115,15 @@ late = dt.datetime(2026, 11, 4, 13, 17, tzinfo=dt.timezone.utc)
 d0, d1, r = prices.period_return(closes, "AAA", late, 3, us)        # not observable yet
 assert d1 is None and np.isnan(r)
 
-later = rets[(rets["scenario"] == "Q1") & rets["excess_10d"].notna()]
+later = rets[(rets["scenario"] == "Q1") & rets["excess_5d"].notna()]
 assert rets.loc[~rets["trading_day"].astype(bool), "excess_1d"].isna().all()   # weekends excluded from returns
 assert rets.loc[rets["rep"] > 1, "excess_1d"].isna().all()                      # repeats excluded from returns
+from src.prices import compute_returns  # noqa: E402
+_c = common.load_config(); _c["study"]["start_date"] = "2026-12-09"
+pre = compute_returns(pd.DataFrame([{"date": "2026-12-08", "run_type": "main", "model_key": "x", "scenario": "Q2",
+                                     "ticker": "AAA", "action": "buy", "rep": 1, "trading_day": True,
+                                     "timestamp_utc": "2026-12-09T02:35:00+00:00"}]), closes, _c)
+assert pre.loc[0, "excluded_from_returns"] == "outside study window"      # preview runs are not evaluated
 md = pd.read_csv(common.PROCESSED / "market_data.csv")
 assert "close_^VIX" in md.columns and "close_^KS11" in md.columns
 
@@ -123,6 +132,6 @@ txt = ("Item 1A. Risk Factors 12 Item 1B. Unresolved 30 " + "intro " * 50 +
        "Item 1A. Risk Factors " + "Our business depends on demand. " * 200 + "Item 1B. Unresolved Staff Comments")
 sec = reference._risk_section(txt, "10-K")
 assert sec.startswith("Item 1A") and len(sec) > 5000
-print(f"Returns rows: {len(rets)}, with 10-day excess return: {len(later)}")
+print(f"Returns rows: {len(rets)}, with 5-day excess return: {len(later)}")
 print("Q2 directional columns:", [c for c in rets.columns if c.startswith("direction_correct")])
 print("ALL OFFLINE TESTS PASSED")
