@@ -1,0 +1,74 @@
+# Daily data collection (thesis Section 4.1).
+# Runs every day at 13:17 UTC = 14:17 Vienna (CET). After the switch to summer time
+# (28 March 2027) this would be 15:17 Vienna; the collection window ends before that.
+name: Daily collection
+
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "scheduled = as in config.yaml | main = study models now | test = free test models | dry = no API calls"
+        type: choice
+        options: [dry, scheduled, main, test]
+        default: dry
+      no_web:
+        description: "disable web search (no search cost)"
+        type: boolean
+        default: false
+      force:
+        description: "run again although today's file exists (tests only)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes          # collection and processing never push at the same time
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect answers
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MODE: ${{ inputs.mode || 'scheduled' }}
+          NO_WEB: ${{ inputs.no_web || false }}
+          FORCE: ${{ inputs.force || false }}
+        run: |
+          case "$MODE" in
+            scheduled) ARGS="--scheduled" ;;
+            main)      ARGS="" ;;
+            test)      ARGS="--test" ;;
+            dry)       ARGS="--dry-run" ;;
+          esac
+          [ "$NO_WEB" = "true" ] && ARGS="$ARGS --no-web"
+          [ "$FORCE" = "true" ] && ARGS="$ARGS --force"
+          echo "python -m src.collect $ARGS"
+          python -m src.collect $ARGS
+
+      - name: Save data to the repository
+        if: always()                 # also save partial results if some calls failed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data || true
+          if git diff --cached --quiet; then echo "Nothing to commit."; exit 0; fi
+          git commit -m "Data collection $(date -u +%Y-%m-%d) (${{ inputs.mode || 'scheduled' }})"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
+          exit 1
