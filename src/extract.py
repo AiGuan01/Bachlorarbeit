@@ -116,11 +116,13 @@ def run(dry_run: bool) -> None:
             key = f"{r['date']}|{r['run_type']}|{r['model_key']}|{r['scenario']}|{r.get('ticker') or ''}|{r.get('rep', 1)}"
             if key in done or not r.get("ok") or (r["run_type"] == "dry" and not dry_run):
                 continue
+            if r["run_type"] == "main" and r["date"] < cfg["study"]["start_date"]:   # pilot day(s)
+                continue
             prompt = EXTRACTION_PROMPT.format(scenario=r["scenario"], prompt=r["prompt"],
                                               response=(r.get("response") or "")[:12000])
             parsed = []
             for model in cfg["extractors"]:
-                res = client.chat(model, prompt, temperature=0, max_tokens=1500, web=False)
+                res = client.chat(model, prompt, temperature=0, max_tokens=cfg["generation"]["max_tokens"], web=False)
                 text = res["data"]["choices"][0]["message"].get("content") if res["ok"] else None
                 parsed.append(parse_json(text))
             rec = {"key": key, "date": r["date"], "run_type": r["run_type"], "model_key": r["model_key"],

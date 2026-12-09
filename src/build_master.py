@@ -7,7 +7,7 @@ Sheets:
     Responses        raw outputs and execution metadata
     Recommendations  date, model, scenario, ticker and decision or stance
     Market data      panel and benchmark closes on each query day, Q3 selection
-    Returns          returns and excess returns after 1, 3 and 10 trading days
+    Returns          returns and excess returns after 1, 3 and 10 trading days (config: study.horizons)
     Simulation       follow-the-AI result per tool for Q2 (buy/sell daily, sell all at the end)
     Evaluation       one row per response with empty columns for the Compass dimensions
                      (incl. timeliness), filled later by the evaluation step (Section 4.3)
@@ -18,7 +18,7 @@ import argparse
 
 import pandas as pd
 
-from src.common import MASTER, PROCESSED, RAW, read_jsonl
+from src.common import MASTER, PROCESSED, RAW, load_config, read_jsonl
 
 EXCEL_CELL_LIMIT = 32000
 COMPASS = ["relevance", "completeness", "financial_accuracy", "risk_disclosure", "timeliness"]
@@ -26,7 +26,10 @@ COMPASS = ["relevance", "completeness", "financial_accuracy", "risk_disclosure",
 
 def _load_csv(name: str) -> pd.DataFrame:
     p = PROCESSED / name
-    return pd.read_csv(p) if p.exists() else pd.DataFrame()
+    try:
+        return pd.read_csv(p) if p.exists() else pd.DataFrame()
+    except pd.errors.EmptyDataError:      # e.g. no trade yet inside the collection window
+        return pd.DataFrame()
 
 
 def run(all_runs: bool) -> None:
@@ -36,7 +39,8 @@ def run(all_runs: bool) -> None:
         print("No raw data yet.")
         return
     if not all_runs:
-        responses = responses[responses["run_type"] == "main"]
+        responses = responses[(responses["run_type"] == "main")
+                              & (responses["date"] >= load_config()["study"]["start_date"])]   # no pilot days
     responses = responses.drop(columns=["raw_response"], errors="ignore")   # kept in data/raw/ only
     if "citations" in responses:
         responses["citations"] = responses["citations"].apply(lambda v: "\n".join(v) if isinstance(v, list) else v)

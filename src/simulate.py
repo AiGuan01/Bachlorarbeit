@@ -10,7 +10,8 @@ Rules (fixed before the start of the collection):
     END   all remaining positions are sold at the last close on or before the last day
           of the collection window (study.start_date + n_days - 1)
 Entry price: the first close of the stock's own exchange after the answer was generated
-(same rule as src.prices). Only trading days and the first answer of a day (rep = 1) are used.
+(same rule as src.prices). Only trading days within the study window and the first answer
+of a day (rep = 1) are used.
 Returns are computed in the stock's local currency (exchange-rate effects are excluded):
     return = (sale proceeds + value of the positions sold at the end) / amount invested - 1
 A tool that never says BUY keeps the money in cash (return 0 %, flagged in `note`).
@@ -83,6 +84,10 @@ def simulate(recs: pd.DataFrame, closes: pd.DataFrame, cfg: dict, run_type: str 
         return pd.DataFrame()
     q2 = q2[q2["trading_day"].astype(bool) & (q2["rep"].fillna(1).astype(int) == 1)]
     end = end_of_window(cfg)
+    start = cfg["study"]["start_date"]
+    q2 = q2[(q2["date"].astype(str) >= start) & (q2["date"].astype(str) <= end.isoformat())]
+    if q2.empty:
+        return pd.DataFrame()
     out = []
     for m in sorted(q2["model_key"].unique()):
         res = run_portfolio(_trades(q2[q2["model_key"] == m], closes, cfg, end), closes, end)

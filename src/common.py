@@ -16,6 +16,7 @@ DATA = ROOT / "data"
 RAW = DATA / "raw"              # one JSONL file per query day, full API responses
 DAILY = DATA / "daily"          # one Excel file per query day (Section 4.1.4)
 MARKET = DATA / "market"        # Q3 selection and panel moves per query day
+PILOT = DATA / "pilot"          # answers replaced by a redo (kept, not used in the analysis)
 NEWS = DATA / "news"            # headlines for the Q2/Q3 companies at query time
 REFERENCE = DATA / "reference"  # filings data and risk-factor headings (prepared before the start)
 PROCESSED = DATA / "processed"  # extraction results, returns, snapshots

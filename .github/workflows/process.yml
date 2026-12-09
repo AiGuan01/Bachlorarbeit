@@ -7,10 +7,13 @@ name: Nightly processing
 on:
   schedule:
     - cron: "23 22 * * *"
+    - cron: "53 22 * * *"      # backup triggers: every step skips what is already done
+    - cron: "23 23 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: write            # the daily report is posted as an issue -> GitHub e-mails it to you
 
 concurrency:
   group: data-writes
@@ -61,3 +64,20 @@ jobs:
           git commit -m "Nightly processing $(date -u +%Y-%m-%d)"
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
           exit 1
+
+      - name: Health check (red run + e-mail if today's data needs attention)
+        if: always()
+        run: python -m src.check process
+
+      - name: Daily report e-mail (posted once per day as a GitHub issue)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D=$(TZ=America/New_York date +%F)
+          python -m src.check report --out report.md > /dev/null || exit 0
+          [ -s report.md ] || exit 0
+          grep -q "outside the collection window" report.md && exit 0
+          TITLE="Daily report $D"
+          N=$(gh issue list --state all --search "\"$TITLE\" in:title" --json title --jq "[.[] | select(.title == \"$TITLE\")] | length")
+          if [ "$N" = "0" ]; then gh issue create --title "$TITLE" --body-file report.md; else echo "Report for $D already sent."; fi

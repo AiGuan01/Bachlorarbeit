@@ -112,10 +112,17 @@ def compute_returns(recs: pd.DataFrame, closes: pd.DataFrame, cfg: dict) -> pd.D
     horizons = cfg["study"]["horizons"]
     q4_h = cfg["study"]["q4_horizons"]
     market = cfg["benchmarks"]["market_index"]
+    first = dt.date.fromisoformat(cfg["study"]["start_date"])
+    last = first + dt.timedelta(days=cfg["study"]["n_days"] - 1)
     out = []
     for _, r in recs.iterrows():
         row = r.to_dict()
         after = answer_time(row)
+        if not first <= dt.date.fromisoformat(row["date"]) <= last:
+            # e.g. a preview run before the start: kept for the Compass, not for returns
+            row["excluded_from_returns"] = "outside study window"
+            out.append(row)
+            continue
         if not bool(r.get("trading_day", True)):
             # Answers given while the US market is closed could not be executed that day:
             # they are evaluated with the Compass, but excluded from the return analysis.

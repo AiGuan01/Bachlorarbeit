@@ -28,7 +28,7 @@ import sys
 import pandas as pd
 
 from src import marketdata
-from src.common import (DAILY, MARKET, NEWS, RAW, FakeClient, OpenRouterClient, append_jsonl,
+from src.common import (DAILY, MARKET, NEWS, PILOT, RAW, FakeClient, OpenRouterClient, append_jsonl,
                         ensure_dirs, load_config, read_jsonl, today_new_york, trading_days,
                         utc_now_iso)
 
@@ -142,12 +142,16 @@ def dry_run_answer(model: str, prompt: str) -> str:
     return "Dry run: the stock moved because of news."
 
 
-def run(day: dt.date, *, test: bool, dry_run: bool, force: bool, no_web: bool) -> int:
+def run(day: dt.date, *, test: bool, dry_run: bool, force: bool, no_web: bool,
+        redo_models: list[str] | None = None) -> int:
     cfg = load_config()
     ensure_dirs()
     trading_day = bool(trading_days(day, day, cfg))   # weekends/holidays are queried too
     run_type = "dry" if dry_run else ("test" if test else "main")
     raw_path = RAW / f"{day.isoformat()}_{run_type}.jsonl"
+    market_path = MARKET / f"{day.isoformat()}_{run_type}.json"
+    if redo_models:
+        return redo(day, cfg, run_type, raw_path, market_path, redo_models, trading_day, dry_run, no_web)
     if raw_path.exists() and not force:
         print(f"{raw_path.name} already exists - skipping (use --force to run again).")
         return 0
@@ -159,14 +163,47 @@ def run(day: dt.date, *, test: bool, dry_run: bool, force: bool, no_web: bool) -
     # Q3 needs yesterday's price moves; if prices are unavailable, Q3 is skipped and logged.
     try:
         q3 = q3_selection(day, cfg)
-        (MARKET / f"{day.isoformat()}_{run_type}.json").write_text(
-            json.dumps(q3, indent=2, ensure_ascii=False), encoding="utf-8")
+        market_path.write_text(json.dumps(q3, indent=2, ensure_ascii=False), encoding="utf-8")
     except Exception as e:  # noqa: BLE001
         print(f"WARNING: Q3 skipped, price data unavailable: {e}", file=sys.stderr)
         q3 = None
 
     items = build_prompts(day, cfg, q3)
     save_news(day, run_type, items)
+    return ask(day, cfg, run_type, raw_path, models, items, trading_day, client, web)
+
+
+def redo(day, cfg, run_type, raw_path, market_path, redo_models, trading_day, dry_run, no_web) -> int:
+    """Asks all of today's prompts again for the named models (e.g. after answers were cut off).
+
+    The replaced answers are not deleted: they move to data/pilot/<day>_<run>_replaced.jsonl.
+    The prompts are rebuilt from today's stored Q3 selection, so every model gets the same
+    questions as in the first run; the news headlines of the first run are kept.
+    """
+    if not raw_path.exists():
+        print(f"{raw_path.name} does not exist - nothing to redo."); return 1
+    unknown = [m for m in redo_models if m not in cfg["models"]]
+    if unknown:
+        print(f"Unknown model keys {unknown}; valid: {list(cfg['models'])}"); return 1
+    rows = read_jsonl(raw_path)
+    keep = [r for r in rows if r["model_key"] not in redo_models]
+    replaced = [r for r in rows if r["model_key"] in redo_models]
+    PILOT.mkdir(parents=True, exist_ok=True)
+    for r in replaced:
+        append_jsonl(PILOT / f"{raw_path.stem}_replaced.jsonl", r)
+    raw_path.unlink()
+    for r in keep:
+        append_jsonl(raw_path, r)
+    q3 = json.loads(market_path.read_text(encoding="utf-8")) if market_path.exists() else None
+    items = build_prompts(day, cfg, q3)
+    models = {m: cfg["models"][m] for m in redo_models}
+    web = cfg["web_search"]["enabled"] and not no_web
+    client = FakeClient(dry_run_answer) if dry_run else OpenRouterClient(cfg)
+    print(f"Redo for {list(models)}: {len(replaced)} answers moved to data/pilot/, {len(keep)} kept.")
+    return ask(day, cfg, run_type, raw_path, models, items, trading_day, client, web, redo=True)
+
+
+def ask(day, cfg, run_type, raw_path, models, items, trading_day, client, web, redo: bool = False) -> int:
     records = []
     reps = n_repeats(day, cfg)
     pinned = cfg.get("provider_order") or {}
@@ -177,6 +214,8 @@ def run(day: dt.date, *, test: bool, dry_run: bool, force: bool, no_web: bool) -
                 res = client.chat(model_id, item["prompt"], temperature=cfg["generation"]["temperature"],
                                   max_tokens=cfg["generation"]["max_tokens"], web=web, extra=extra)
                 rec = response_record(day, run_type, model_key, model_id, item, res, cfg, web, trading_day, rep)
+                if redo:
+                    rec["redo"] = True            # asked again later on the same day (see data/pilot/)
                 append_jsonl(raw_path, rec)       # written immediately, so a crash loses nothing
                 records.append(rec)
                 status = "ok" if rec["ok"] else f"ERROR {rec['error']}"
@@ -199,6 +238,8 @@ def main() -> None:
     ap.add_argument("--no-web", action="store_true", help="disable web search (free pilot without search cost)")
     ap.add_argument("--force", action="store_true", help="run again although today's file exists (tests only)")
     ap.add_argument("--date", help="override the query date (YYYY-MM-DD), for testing only")
+    ap.add_argument("--redo-models", default="",
+                    help="comma-separated model keys: ask today's prompts again for these models only")
     ap.add_argument("--scheduled", action="store_true",
                     help="called by the scheduler: behaviour comes from study.schedule_mode in config.yaml")
     a = ap.parse_args()
@@ -214,7 +255,8 @@ def main() -> None:
             if day not in window:
                 print(f"{day} is outside the collection window {window[0]} - {window[-1]}."); sys.exit(0)
         a.test = mode == "test"
-    sys.exit(run(day, test=a.test, dry_run=a.dry_run, force=a.force, no_web=a.no_web))
+    redo = [m.strip() for m in a.redo_models.split(",") if m.strip()]
+    sys.exit(run(day, test=a.test, dry_run=a.dry_run, force=a.force, no_web=a.no_web, redo_models=redo))
 
 
 if __name__ == "__main__":

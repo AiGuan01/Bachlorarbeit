@@ -6,6 +6,8 @@ name: Daily collection
 on:
   schedule:
     - cron: "17 13 * * *"
+    - cron: "47 13 * * *"      # backup triggers: a run that finds today's file skips
+    - cron: "17 14 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -21,6 +23,10 @@ on:
         description: "run again although today's file exists (tests only)"
         type: boolean
         default: false
+      redo_models:
+        description: "ask today's prompts again for these models only, e.g. gemini,claude (old answers move to data/pilot/)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -50,6 +56,7 @@ jobs:
           MODE: ${{ inputs.mode || 'scheduled' }}
           NO_WEB: ${{ inputs.no_web || false }}
           FORCE: ${{ inputs.force || false }}
+          REDO: ${{ inputs.redo_models || '' }}
         run: |
           case "$MODE" in
             scheduled) ARGS="--scheduled" ;;
@@ -59,6 +66,7 @@ jobs:
           esac
           [ "$NO_WEB" = "true" ] && ARGS="$ARGS --no-web"
           [ "$FORCE" = "true" ] && ARGS="$ARGS --force"
+          [ -n "$REDO" ] && ARGS="$ARGS --redo-models $REDO"
           echo "python -m src.collect $ARGS"
           python -m src.collect $ARGS
 
@@ -72,3 +80,7 @@ jobs:
           git commit -m "Data collection $(date -u +%Y-%m-%d) (${{ inputs.mode || 'scheduled' }})"
           for i in 1 2 3 4 5; do git pull --rebase && git push && exit 0; sleep 15; done
           exit 1
+
+      - name: Health check (red run + e-mail if today's data needs attention)
+        if: always() && (!inputs.mode || inputs.mode == 'scheduled' || inputs.mode == 'main')
+        run: python -m src.check collect
