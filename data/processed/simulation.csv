@@ -1,0 +1,7 @@
+model_key,n_buy,n_sell_executed,invested,final_value,return,note,rank,window_end,run_type
+chatgpt,0,0,0.0,0.0,0.0,never bought: stayed in cash,1.0,2027-01-23,main
+claude,1,0,100.0,100.0,0.0,,1.0,2027-01-23,main
+deepseek,1,0,100.0,100.0,0.0,,1.0,2027-01-23,main
+gemini,2,0,200.0,200.0,0.0,,1.0,2027-01-23,main
+qwen,0,0,0.0,0.0,0.0,never bought: stayed in cash,1.0,2027-01-23,main
+all_buy (reference),3,0,300.0,300.0,0.0,,,2027-01-23,main
