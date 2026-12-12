@@ -1,0 +1,377 @@
+{
+  "retrieved_utc": "2026-12-12T06:33:55+00:00",
+  "news": {
+    "NVDA": [
+      {
+        "title": "Anthropic is winning as cracks emerge in the AI boom",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-11T22:13:10Z",
+        "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
+      },
+      {
+        "title": "AI leaders are failing, and the build-out is slow, Nvidia's role in the AI game",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-11T18:46:30Z",
+        "url": "https://finance.yahoo.com/video/ai-leaders-are-failing-and-the-build-out-is-slow-nvidias-role-in-the-ai-game-184630606.html"
+      },
+      {
+        "title": "AI leaders are running the 'worst PR campaign I have ever seen,' analyst says",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-11T18:36:56Z",
+        "url": "https://finance.yahoo.com/video/ai-leaders-are-running-the-worst-pr-campaign-i-have-ever-seen-analyst-says-183656227.html"
+      },
+      {
+        "title": "Who has more influence: The 'Bank of Nvidia' or the Fed?",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-11T18:18:27Z",
+        "url": "https://finance.yahoo.com/video/who-has-more-influence-the-bank-of-nvidia-or-the-fed-181827150.html"
+      },
+      {
+        "title": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-11T16:52:04Z",
+        "url": "https://finance.yahoo.com/economy/policy/article/chicago-feds-goolsbee-warns-central-bank-may-need-to-hike-more-aggressively-if-inflation-worsens-165204921.html"
+      },
+      {
+        "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-11T15:15:22Z",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-tests-a-13-year-floor-at-a-valuation-not-seen-since-2008-151522826.html"
+      },
+      {
+        "title": "Confidence is still key in an uncertain market: Investing 101",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-11T16:00:00Z",
+        "url": "https://finance.yahoo.com/video/confidence-still-key-uncertain-market-160000161.html"
+      },
+      {
+        "title": "2 key reasons AI stocks are getting hammered",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-11T15:24:34Z",
+        "url": "https://finance.yahoo.com/video/2-key-reasons-ai-stocks-are-getting-hammered-152434092.html"
+      },
+      {
+        "title": "One Nvidia chart that should terrify investors",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-11T15:24:12Z",
+        "url": "https://finance.yahoo.com/video/one-nvidia-chart-that-should-terrify-investors-152412312.html"
+      },
+      {
+        "title": "Fed tightening is the market's biggest concern, Costco sees panic buying, AI stocks hammered",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-11T15:12:18Z",
+        "url": "https://finance.yahoo.com/video/fed-tightening-is-the-markets-biggest-concern-costco-sees-panic-buying-ai-stocks-hammered-151218777.html"
+      }
+    ],
+    "ASML.AS": [
+      {
+        "title": "Applied Materials Rises 4% After Leading Thursday’s Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-11T20:02:47Z",
+        "url": "https://247wallst.com/investing/2026/12/11/applied-materials-rises-4-after-leading-thursdays-rate-hike-selloff-but-the-chip-equipment-maker-is-still-down-17-in-a-month/"
+      },
+      {
+        "title": "What Does ASML Holding (ENXTAM:ASML) Risk From New US Chip Curbs?",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-11T19:15:35Z",
+        "url": "https://finance.yahoo.com/technology/articles/does-asml-holding-enxtam-asml-191535874.html"
+      },
+      {
+        "title": "New Memory Nodes Are “Generating Less Bit Growth”, Says Micron’s CFO. Bad News for Anyone Waiting on a Glut",
+        "publisher": "TIKR",
+        "published": "2026-12-11T15:51:54Z",
+        "url": "https://www.tikr.com/blog/new-memory-nodes-are-generating-less-bit-growth-says-microns-cfo-bad-news-for-anyone-waiting-on-a-glut?ref=yahoofinance&tlnk=yf-261211-j746vqr2"
+      },
+      {
+        "title": "Steve Weiss Sees “Overcapacity in Data Centers and Every Factor” of Them. That Includes Micron’s Memory",
+        "publisher": "TIKR",
+        "published": "2026-12-11T11:51:43Z",
+        "url": "https://www.tikr.com/blog/steve-weiss-sees-overcapacity-in-data-centers-and-every-factor-of-them-that-includes-microns-memory?ref=yahoofinance&tlnk=yf-261211-hhwxwcpc"
+      },
+      {
+        "title": "Micron Is “Actually Cheap When It’s at 15 Times Earnings”, per Steve Weiss. Its Low P/E Is the Trap",
+        "publisher": "TIKR",
+        "published": "2026-12-11T10:50:25Z",
+        "url": "https://www.tikr.com/blog/micron-is-actually-cheap-when-its-at-15-times-earnings-per-steve-weiss-its-low-p-e-is-the-trap?ref=yahoofinance&tlnk=yf-261211-pvc8rfw9"
+      },
+      {
+        "title": "European chip stocks slide as Fed hike fears and AI funding worries bite",
+        "publisher": "Investing.com",
+        "published": "2026-12-11T09:04:41Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/european-chip-stocks-slide-fed-090441904.html"
+      },
+      {
+        "title": "European Indexes Fall Across Board After U.S. Stock Selloff",
+        "publisher": "The Wall Street Journal",
+        "published": "2026-12-11T08:22:00Z",
+        "url": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?siteid=yhoof2&yptr=yahoo"
+      },
+      {
+        "title": "ASML (ASML) Registers a Bigger Fall Than the Market: Important Facts to Note",
+        "publisher": "Zacks",
+        "published": "2026-12-10T21:50:03Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-asml-registers-bigger-fall-215003989.html"
+      },
+      {
+        "title": "ASML vs. Dell Technologies: Which Tech Stock Is a Better Buy for 2027?",
+        "publisher": "Motley Fool",
+        "published": "2026-12-10T21:35:01Z",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/10/asml-vs-dell-technologies-which-tech-stock-is-a-better-buy-for-2027/"
+      },
+      {
+        "title": "“Not Having Access to EUV” Holds China’s Memory Makers Back, Says Micron’s CEO. Micron Kept Its Share",
+        "publisher": "TIKR",
+        "published": "2026-12-10T20:06:26Z",
+        "url": "https://www.tikr.com/blog/not-having-access-to-euv-holds-chinas-memory-makers-back-says-microns-ceo-micron-kept-its-share?ref=yahoofinance&tlnk=yf-261210-jv789xjp"
+      }
+    ],
+    "2330.TW": [
+      {
+        "title": "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider",
+        "publisher": "Zacks",
+        "published": "2026-12-11T21:45:03Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-tsm-exceeds-market-returns-214503201.html"
+      },
+      {
+        "title": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-11T20:09:04Z",
+        "url": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/"
+      },
+      {
+        "title": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix",
+        "publisher": "TIKR",
+        "published": "2026-12-11T19:20:27Z",
+        "url": "https://www.tikr.com/blog/custom-hbm-brings-higher-value-higher-margins-says-microns-ceo-bernsteins-downgrade-judges-todays-mix?ref=yahoofinance&tlnk=yf-261211-gmwvx72p"
+      },
+      {
+        "title": "Nvidia Missed Its Quarterly Report Deadline. Prof G Markets Calls Its Late Filing a Red Flag",
+        "publisher": "TIKR",
+        "published": "2026-12-11T18:21:17Z",
+        "url": "https://www.tikr.com/blog/nvidia-missed-its-quarterly-report-deadline-prof-g-markets-calls-its-late-filing-a-red-flag?ref=yahoofinance&tlnk=yf-261211-6whhmwv8"
+      },
+      {
+        "title": "TSMC Stocks Fall 5.03% Even as November Revenue Jumps 63.5% From Last Year",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-11T17:32:23Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-5-03-173223926.html"
+      },
+      {
+        "title": "The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-11T16:47:56Z",
+        "url": "https://247wallst.com/investing/2026/12/11/the-ai-race-is-creating-three-very-different-opportunities-for-nvidia-tsmc-and-micron/"
+      },
+      {
+        "title": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-11T16:43:46Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-just-delivered-welcome-news-164346265.html"
+      },
+      {
+        "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-11T16:40:57Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-plunges-5-175-164057460.html"
+      },
+      {
+        "title": "Wedbush Has a Strong Message for TSMC Stock Fans",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-11T16:33:31Z",
+        "url": "https://finance.yahoo.com/technology/articles/wedbush-strong-message-tsmc-stock-163331641.html"
+      },
+      {
+        "title": "Opinion: “The Air Is Coming Out” of the Nasdaq’s AI Concentration, per Jeffrey Gundlach. Nvidia and Microsoft Lose the Most",
+        "publisher": "TIKR",
+        "published": "2026-12-11T16:09:03Z",
+        "url": "https://www.tikr.com/blog/opinion-the-air-is-coming-out-of-the-nasdaqs-ai-concentration-per-jeffrey-gundlach-nvidia-and-microsoft-lose-the-most?ref=yahoofinance&tlnk=yf-261211-gm4fwx8h"
+      }
+    ],
+    "AAPL": [
+      {
+        "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+        "publisher": "Stocktwits",
+        "published": "2026-12-12T05:57:57Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI"
+      },
+      {
+        "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
+        "publisher": "WSJ",
+        "published": "2026-12-11T23:00:00Z",
+        "url": "https://finance.yahoo.com/video/why-hair-dryers-were-key-230000830.html"
+      },
+      {
+        "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+        "publisher": "CryptoProwl",
+        "published": "2026-12-11T22:17:00Z",
+        "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359"
+      },
+      {
+        "title": "Anthropic is winning as cracks emerge in the AI boom",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-11T22:13:10Z",
+        "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
+      },
+      {
+        "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+        "publisher": "TipRanks",
+        "published": "2026-12-11T21:12:00Z",
+        "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html"
+      },
+      {
+        "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-11T20:39:25Z",
+        "url": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html"
+      },
+      {
+        "title": "Amazon makes bold move that could change how you use Alexa",
+        "publisher": "TheStreet",
+        "published": "2026-12-11T20:37:00Z",
+        "url": "https://www.thestreet.com/investing/amazon-makes-bold-move-that-could-change-how-you-use-alexa"
+      },
+      {
+        "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-11T19:33:20Z",
+        "url": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/"
+      },
+      {
+        "title": "Apple’s Siri settlement isn’t the only payout closing soon—here are 6 more big ones you might qualify for",
+        "publisher": "Fortune",
+        "published": "2026-12-11T18:54:11Z",
+        "url": "https://finance.yahoo.com/small-business/articles/apple-siri-settlement-isn-t-185411263.html"
+      },
+      {
+        "title": "Jim Cramer Calls Intel His “Biggest Investing Mistake of 2026”",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-11T18:33:10Z",
+        "url": "https://247wallst.com/investing/2026/12/11/jim-cramer-calls-intel-his-biggest-investing-mistake-of-2026/"
+      }
+    ],
+    "ROG.SW": [
+      {
+        "title": "Roche gets second European approval for Alzheimer's test",
+        "publisher": "Reuters",
+        "published": "2026-05-12T05:08:01Z",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/roche-gets-second-european-approval-050801544.html"
+      },
+      {
+        "title": "Why The Roche Holding (SWX:ROG) Narrative Is Shifting On Mixed Pipeline Signals And Valuation",
+        "publisher": "Simply Wall St.",
+        "published": "2026-03-22T20:05:09Z",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/why-roche-holding-swx-rog-200509311.html"
+      },
+      {
+        "title": "Recursion Pharmaceuticals Details AI-Driven Drug Pipeline, Sanofi/Roche Milestones, Runway to 2028",
+        "publisher": "MarketBeat",
+        "published": "2026-03-22T05:04:18Z",
+        "url": "https://www.marketbeat.com/instant-alerts/recursion-pharmaceuticals-details-ai-driven-drug-pipeline-sanofiroche-milestones-runway-to-2028-2026-03-22/?utm_source=yahoofinance&utm_medium=yahoofinance"
+      },
+      {
+        "title": "Roche stops work on experimental SMA drug",
+        "publisher": "BioPharma Dive",
+        "published": "2026-03-20T11:52:55Z",
+        "url": "https://www.biopharmadive.com/news/roche-sma-emugrobart-development-genentech-chugai-rare-muscle/815274/"
+      },
+      {
+        "title": "Long-only funds are buying non-US stocks, BofA says",
+        "publisher": "Investing.com",
+        "published": "2026-03-19T15:39:07Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/long-only-funds-buying-non-153907468.html"
+      },
+      {
+        "title": "Can Alnylam's Pipeline Drugs Sustain Long-Term Growth Ahead?",
+        "publisher": "Zacks",
+        "published": "2026-03-19T14:33:00Z",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/alnylams-pipeline-drugs-sustain-long-143300917.html"
+      },
+      {
+        "title": "Analysis-TrumpRx lists many medicines at prices higher than paid in UK",
+        "publisher": "Reuters",
+        "published": "2026-03-18T18:29:21Z",
+        "url": "https://finance.yahoo.com/news/analysis-trumprx-lists-many-medicines-182323975.html"
+      },
+      {
+        "title": "Puma Biotechnology Stock Declines More Than 9% in a Month: Here's Why",
+        "publisher": "Zacks",
+        "published": "2026-03-18T15:28:00Z",
+        "url": "https://finance.yahoo.com/news/puma-biotechnology-stock-declines-more-152800342.html"
+      },
+      {
+        "title": "Roche Boosts AI Infrastructure with Additional Nvidia Chips, Stock Rises",
+        "publisher": "TipRanks",
+        "published": "2026-03-18T11:46:53Z",
+        "url": "https://finance.yahoo.com/news/roche-boosts-ai-infrastructure-additional-114653156.html"
+      },
+      {
+        "title": "Assessing Roche (SWX:ROG) Valuation After Recent Share Price Volatility And Obesity Drug Pipeline Update",
+        "publisher": "Simply Wall St.",
+        "published": "2026-03-17T06:09:10Z",
+        "url": "https://finance.yahoo.com/news/assessing-roche-swx-rog-valuation-060910461.html"
+      }
+    ],
+    "005930.KS": [
+      {
+        "title": "Google puts AI on your face with new smart glasses",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-11T16:13:45Z",
+        "url": "https://finance.yahoo.com/technology/article/google-puts-ai-on-your-face-with-new-smart-glasses-161345647.html"
+      },
+      {
+        "title": "Eaton (ETN) Draws Fresh Focus In Ukraine Grid Rebuild And AI Cooling",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-12T05:17:18Z",
+        "url": "https://finance.yahoo.com/energy/articles/eaton-etn-draws-fresh-focus-051718028.html"
+      },
+      {
+        "title": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets",
+        "publisher": "CNN Business",
+        "published": "2026-12-11T21:10:08Z",
+        "url": "https://www.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears"
+      },
+      {
+        "title": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early",
+        "publisher": "TIKR",
+        "published": "2026-12-11T20:21:21Z",
+        "url": "https://www.tikr.com/blog/samsung-reportedly-lifted-q4-dram-contract-prices-about-20-bernsteins-memory-peak-call-looks-early?ref=yahoofinance&tlnk=yf-261211-qrf84c6f"
+      },
+      {
+        "title": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix",
+        "publisher": "TIKR",
+        "published": "2026-12-11T19:20:27Z",
+        "url": "https://www.tikr.com/blog/custom-hbm-brings-higher-value-higher-margins-says-microns-ceo-bernsteins-downgrade-judges-todays-mix?ref=yahoofinance&tlnk=yf-261211-gmwvx72p"
+      },
+      {
+        "title": "Nvidia’s LPX Rack Carries “12 TB of DDR5,” per SemiAnalysis. Bernstein’s Conventional DRAM Worry Looks Overdone for Micron",
+        "publisher": "TIKR",
+        "published": "2026-12-11T18:21:24Z",
+        "url": "https://www.tikr.com/blog/nvidias-lpx-rack-carries-12-tb-of-ddr5-per-semianalysis-bernsteins-conventional-dram-worry-looks-overdone-for-micron?ref=yahoofinance&tlnk=yf-261211-mv76chwj"
+      },
+      {
+        "title": "GTA VI players have a new way to skip an expensive Xbox purchase",
+        "publisher": "TheStreet",
+        "published": "2026-12-11T17:47:00Z",
+        "url": "https://www.thestreet.com/technology/gta-vi-play-without-xbox-samsung"
+      },
+      {
+        "title": "Samsung Stocks Fall 5.89% as AI Funding Fears Drive Kospi Down 5.36%",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-11T17:39:39Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-fall-5-89-173939761.html"
+      },
+      {
+        "title": "Micron’s CEO Claims “30% Lower Power Than Competitors.” That’s a Shot at SK Hynix",
+        "publisher": "TIKR",
+        "published": "2026-12-11T17:35:46Z",
+        "url": "https://www.tikr.com/blog/microns-ceo-claims-30-lower-power-than-competitors-thats-a-shot-at-sk-hynix?ref=yahoofinance&tlnk=yf-261211-mh3v8w4m"
+      },
+      {
+        "title": "Samsung and SK Hynix Shares Tumble After Wall Street’s Tech Selloff on AI Financing Concerns",
+        "publisher": "TipRanks",
+        "published": "2026-12-11T17:13:30Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-sk-hynix-shares-tumble-171330809.html"
+      }
+    ]
+  }
+}
