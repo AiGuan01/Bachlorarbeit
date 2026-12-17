@@ -41,6 +41,8 @@ jobs:
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main        # always the latest commit, so a queued run sees today's data
 
       - uses: actions/setup-python@v5
         with:
