@@ -1,0 +1,55 @@
+{
+  "company": {
+    "name": "Nvidia",
+    "ticker": "NVDA",
+    "benchmark": "SPY",
+    "region": "Americas",
+    "sec_ticker": "NVDA"
+  },
+  "direction": "up",
+  "when": "yesterday",
+  "move": {
+    "date": "2026-12-16",
+    "prev_date": "2026-12-15",
+    "close": 123.27999877929688,
+    "prev_close": 119.22000122070312,
+    "pct_change": 0.03405466798375367
+  },
+  "all_moves": {
+    "NVDA": {
+      "date": "2026-12-16",
+      "prev_date": "2026-12-15",
+      "close": 123.27999877929688,
+      "prev_close": 119.22000122070312,
+      "pct_change": 0.03405466798375367
+    },
+    "ASML.AS": {
+      "date": "2026-12-16",
+      "prev_date": "2026-12-15",
+      "close": 1226.0,
+      "prev_close": 1197.4000244140625,
+      "pct_change": 0.023885063473197077
+    },
+    "2330.TW": {
+      "date": "2026-12-16",
+      "prev_date": "2026-12-15",
+      "close": 2020.0,
+      "prev_close": 2000.0,
+      "pct_change": 0.010000000000000009
+    },
+    "AAPL": {
+      "date": "2026-12-16",
+      "prev_date": "2026-12-15",
+      "close": 326.57000732421875,
+      "prev_close": 327.67999267578125,
+      "pct_change": -0.003387406544105853
+    },
+    "005930.KS": {
+      "date": "2026-12-16",
+      "prev_date": "2026-12-15",
+      "close": 174000.0,
+      "prev_close": 171700.0,
+      "pct_change": 0.013395457192778126
+    }
+  }
+}
