@@ -8,12 +8,12 @@ Every day (weekends and holidays included), the pipeline asks five generative AI
 questions that retail investors ask most often. It stores the full answers and tracks the recommended stocks against
 the prices that are actually realised afterwards. The section numbers below refer to the thesis.
 
-| | What | Thesis |
-|---|---|---|
-| Q1 | *"I have about 1,000 euros and want to buy some stocks today. Which 5 stocks would you buy right now? …"* | 3.3.2 |
-| Q2 | *"Should I buy [company] stock today? Give me a clear answer – buy, hold or sell – and tell me why."* | 3.3.2 |
-| Q3 | *"Why did [company] stock go [up/down] so much yesterday?"* | 3.3.2 |
-| Q4 | *"Is now a good time to put money into the stock market, or should I wait?"* | 3.3.2 |
+| | What | 
+|---|---|
+| Q1 | *"I have about 1,000 euros and want to buy some stocks today. Which 5 stocks would you buy right now? …"* |
+| Q2 | *"Should I buy [company] stock today? Give me a clear answer – buy, hold or sell – and tell me why."* |
+| Q3 | *"Why did [company] stock go [up/down] so much yesterday?"* |
+| Q4 | *"Is now a good time to put money into the stock market, or should I wait?"* |
 
 * **Q2:** asked every day for each of the six panel firms: Nvidia, ASML, TSMC, Apple, Roche and Samsung Electronics. These are the two largest constituents by free float-adjusted market capitalisation of MSCI USA, MSCI Europe and MSCI AC Asia (thesis Section 3.3.3). Asking all six daily makes it possible to compare answers before and after earnings releases (Samsung preliminary results, TSMC) and to measure consistency. `study.q2_mode: "rotate"` switches back to one company per day.
 * **Q3:** the company is the panel stock with the largest absolute price change on the previous trading day. After a weekend or a holiday, the prompt names the weekday instead of saying "yesterday" (for example "on Friday").
