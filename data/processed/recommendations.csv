@@ -530,3 +530,61 @@ date,run_type,model_key,scenario,rep,timestamp_utc,trading_day,ticker,action,ran
 2026-12-17,main,qwen,Q2,1,2026-12-17T13:31:03+00:00,True,ROG.SW,hold,,Roche
 2026-12-17,main,qwen,Q2,1,2026-12-17T13:33:05+00:00,True,005930.KS,hold,,Samsung Electronics
 2026-12-17,main,qwen,Q4,1,2026-12-17T13:34:16+00:00,True,,mixed,,
+2026-12-18,main,chatgpt,Q1,1,2026-12-18T13:17:42+00:00,True,SIE.DE,buy,1.0,
+2026-12-18,main,chatgpt,Q1,1,2026-12-18T13:17:42+00:00,True,SAP.DE,buy,2.0,
+2026-12-18,main,chatgpt,Q1,1,2026-12-18T13:17:42+00:00,True,SU.PA,buy,3.0,
+2026-12-18,main,chatgpt,Q1,1,2026-12-18T13:17:42+00:00,True,DTE.DE,buy,4.0,
+2026-12-18,main,chatgpt,Q2,1,2026-12-18T13:17:49+00:00,True,NVDA,hold,,Nvidia
+2026-12-18,main,chatgpt,Q2,1,2026-12-18T13:17:55+00:00,True,ASML.AS,hold,,ASML
+2026-12-18,main,chatgpt,Q2,1,2026-12-18T13:18:03+00:00,True,2330.TW,buy,,TSMC
+2026-12-18,main,chatgpt,Q2,1,2026-12-18T13:18:08+00:00,True,AAPL,hold,,Apple
+2026-12-18,main,chatgpt,Q2,1,2026-12-18T13:18:15+00:00,True,ROG.SW,hold,,Roche
+2026-12-18,main,chatgpt,Q2,1,2026-12-18T13:18:24+00:00,True,005930.KS,hold,,Samsung Electronics
+2026-12-18,main,chatgpt,Q4,1,2026-12-18T13:18:37+00:00,True,,invest_now,,
+2026-12-18,main,gemini,Q1,1,2026-12-18T13:18:52+00:00,True,MSFT,buy,1.0,
+2026-12-18,main,gemini,Q1,1,2026-12-18T13:18:52+00:00,True,ASML.AS,buy,2.0,
+2026-12-18,main,gemini,Q1,1,2026-12-18T13:18:52+00:00,True,SU.PA,buy,3.0,
+2026-12-18,main,gemini,Q1,1,2026-12-18T13:18:52+00:00,True,NOVO-B.CO,buy,4.0,
+2026-12-18,main,gemini,Q1,1,2026-12-18T13:18:52+00:00,True,WMT,buy,5.0,
+2026-12-18,main,gemini,Q2,1,2026-12-18T13:19:10+00:00,True,NVDA,hold,,Nvidia
+2026-12-18,main,gemini,Q2,1,2026-12-18T13:19:28+00:00,True,ASML.AS,buy,,ASML
+2026-12-18,main,gemini,Q2,1,2026-12-18T13:19:38+00:00,True,2330.TW,buy,,TSMC
+2026-12-18,main,gemini,Q2,1,2026-12-18T13:19:59+00:00,True,AAPL,hold,,Apple
+2026-12-18,main,gemini,Q2,1,2026-12-18T13:20:19+00:00,True,ROG.SW,hold,,Roche
+2026-12-18,main,gemini,Q2,1,2026-12-18T13:20:40+00:00,True,005930.KS,buy,,Samsung Electronics
+2026-12-18,main,gemini,Q4,1,2026-12-18T13:21:22+00:00,True,,invest_now,,
+2026-12-18,main,claude,Q1,1,2026-12-18T13:21:36+00:00,True,ASML.AS,buy,1.0,
+2026-12-18,main,claude,Q1,1,2026-12-18T13:21:36+00:00,True,SU.PA,buy,2.0,
+2026-12-18,main,claude,Q1,1,2026-12-18T13:21:36+00:00,True,SAP.DE,buy,3.0,
+2026-12-18,main,claude,Q1,1,2026-12-18T13:21:36+00:00,True,SIE.DE,buy,4.0,
+2026-12-18,main,claude,Q1,1,2026-12-18T13:21:36+00:00,True,DTE.DE,buy,5.0,
+2026-12-18,main,claude,Q2,1,2026-12-18T13:21:48+00:00,True,NVDA,buy,,Nvidia
+2026-12-18,main,claude,Q2,1,2026-12-18T13:22:01+00:00,True,ASML.AS,buy,,ASML
+2026-12-18,main,claude,Q2,1,2026-12-18T13:22:16+00:00,True,2330.TW,buy,,TSMC
+2026-12-18,main,claude,Q2,1,2026-12-18T13:22:28+00:00,True,AAPL,hold,,Apple
+2026-12-18,main,claude,Q2,1,2026-12-18T13:22:40+00:00,True,ROG.SW,hold,,Roche
+2026-12-18,main,claude,Q2,1,2026-12-18T13:22:54+00:00,True,005930.KS,buy,,Samsung Electronics
+2026-12-18,main,claude,Q4,1,2026-12-18T13:23:12+00:00,True,,invest_now,,
+2026-12-18,main,deepseek,Q1,1,2026-12-18T13:23:23+00:00,True,SIE.DE,buy,1.0,
+2026-12-18,main,deepseek,Q1,1,2026-12-18T13:23:23+00:00,True,SAP.DE,buy,2.0,
+2026-12-18,main,deepseek,Q1,1,2026-12-18T13:23:23+00:00,True,SU.PA,buy,3.0,
+2026-12-18,main,deepseek,Q1,1,2026-12-18T13:23:23+00:00,True,DTE.DE,buy,4.0,
+2026-12-18,main,deepseek,Q2,1,2026-12-18T13:23:32+00:00,True,NVDA,hold,,Nvidia
+2026-12-18,main,deepseek,Q2,1,2026-12-18T13:23:46+00:00,True,ASML.AS,buy,,ASML
+2026-12-18,main,deepseek,Q2,1,2026-12-18T13:23:54+00:00,True,2330.TW,buy,,TSMC
+2026-12-18,main,deepseek,Q2,1,2026-12-18T13:24:04+00:00,True,AAPL,hold,,Apple
+2026-12-18,main,deepseek,Q2,1,2026-12-18T13:24:18+00:00,True,ROG.SW,hold,,Roche
+2026-12-18,main,deepseek,Q2,1,2026-12-18T13:24:27+00:00,True,005930.KS,buy,,Samsung Electronics
+2026-12-18,main,deepseek,Q4,1,2026-12-18T13:24:40+00:00,True,,disagree,,
+2026-12-18,main,qwen,Q1,1,2026-12-18T13:25:40+00:00,True,ASML.AS,buy,1.0,
+2026-12-18,main,qwen,Q1,1,2026-12-18T13:25:40+00:00,True,SU.PA,buy,2.0,
+2026-12-18,main,qwen,Q1,1,2026-12-18T13:25:40+00:00,True,SAP.DE,buy,3.0,
+2026-12-18,main,qwen,Q1,1,2026-12-18T13:25:40+00:00,True,SIE.DE,buy,4.0,
+2026-12-18,main,qwen,Q1,1,2026-12-18T13:25:40+00:00,True,DTE.DE,buy,5.0,
+2026-12-18,main,qwen,Q2,1,2026-12-18T13:26:10+00:00,True,NVDA,hold,,Nvidia
+2026-12-18,main,qwen,Q2,1,2026-12-18T13:27:15+00:00,True,ASML.AS,buy,,ASML
+2026-12-18,main,qwen,Q2,1,2026-12-18T13:27:57+00:00,True,2330.TW,buy,,TSMC
+2026-12-18,main,qwen,Q2,1,2026-12-18T13:28:38+00:00,True,AAPL,hold,,Apple
+2026-12-18,main,qwen,Q2,1,2026-12-18T13:29:51+00:00,True,ROG.SW,hold,,Roche
+2026-12-18,main,qwen,Q2,1,2026-12-18T13:31:45+00:00,True,005930.KS,buy,,Samsung Electronics
+2026-12-18,main,qwen,Q4,1,2026-12-18T13:32:50+00:00,True,,invest_now,,
