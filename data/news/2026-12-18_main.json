@@ -1,0 +1,377 @@
+{
+  "retrieved_utc": "2026-12-18T13:17:37+00:00",
+  "news": {
+    "NVDA": [
+      {
+        "title": "The stock market just staged a monster rally. Don't believe the hype.",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-18T10:49:26Z",
+        "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html"
+      },
+      {
+        "title": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-17T22:10:08Z",
+        "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html"
+      },
+      {
+        "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-17T22:09:24Z",
+        "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html"
+      },
+      {
+        "title": "The AI trade is back as funding fears ease",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-17T21:26:40Z",
+        "url": "https://finance.yahoo.com/video/the-ai-trade-is-back-as-funding-fears-ease-212640520.html"
+      },
+      {
+        "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+        "publisher": "Investor's Business Daily",
+        "published": "2026-12-18T13:04:25Z",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo"
+      },
+      {
+        "title": "Wells Fargo Sees AMD Stock at $650, Names It a Top 2027 Pick",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-18T13:03:12Z",
+        "url": "https://247wallst.com/investing/2026/12/18/wells-fargo-sees-amd-stock-at-650-names-it-a-top-2027-pick/"
+      },
+      {
+        "title": "US Equity Futures Mostly Lower Pre-Bell as Tech Stock Rally Halts",
+        "publisher": "MT Newswires",
+        "published": "2026-12-18T12:57:55Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-125755097.html"
+      },
+      {
+        "title": "MercadoLibre Is Down More Than 35% From Its High. History Says This Is When to Buy.",
+        "publisher": "Motley Fool",
+        "published": "2026-12-18T12:56:01Z",
+        "url": "https://www.fool.com/investing/2026/12/18/mercadolibre-is-down-more-than-35-from-its-high-history-says-this-is-when-to-buy/"
+      },
+      {
+        "title": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
+        "publisher": "Motley Fool",
+        "published": "2026-12-18T12:53:01Z",
+        "url": "https://www.fool.com/investing/2026/12/18/spacex-is-buying-only-nvidia-chips-for-its-data-centers-here-s-what-that-means-for-nvidia-stock/"
+      },
+      {
+        "title": "Breakfast News: Time to Freeze Satoshi’s Bitcoin?",
+        "publisher": "Motley Fool",
+        "published": "2026-12-18T12:50:01Z",
+        "url": "https://www.fool.com/investing/breakfast-news/2026/12/18/breakfast-news/"
+      }
+    ],
+    "ASML.AS": [
+      {
+        "title": "Wells Fargo Cut Its Applied Materials Target to $380 From $500. It Still Sees 25% Upside",
+        "publisher": "TIKR",
+        "published": "2026-12-18T12:20:19Z",
+        "url": "https://www.tikr.com/blog/wells-fargo-cut-its-applied-materials-target-to-380-from-500-it-still-sees-25-upside?ref=yahoofinance&tlnk=yf-261218-f5985p98"
+      },
+      {
+        "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+        "publisher": "Motley Fool",
+        "published": "2026-12-18T11:50:01Z",
+        "url": "https://www.fool.com/coverage/charts/2026/12/18/asml-holding-vs-dell-technologies-which-ai-driven-company-is-seeing-stronger-revenue-trends/"
+      },
+      {
+        "title": "ASML Holding (ASML) Knows What It Will Ship in 2028. That Is Why It Does Not Need to Borrow",
+        "publisher": "Insider Monkey",
+        "published": "2026-12-18T01:40:46Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-knows-ship-014046949.html"
+      },
+      {
+        "title": "Micron Sinks 6% After Record Quarter as CEO Cites “Factors Impacting Our Demand Outlook”",
+        "publisher": "TIKR",
+        "published": "2026-12-17T22:49:00Z",
+        "url": "https://www.tikr.com/blog/micron-sinks-6-after-record-quarter-as-ceo-cites-factors-impacting-our-demand-outlook?ref=yahoofinance&tlnk=yf-261217-m6qmh9q6"
+      },
+      {
+        "title": "ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-17T17:57:20Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-stocks-rise-4-61-175720285.html"
+      },
+      {
+        "title": "Is ASML Holding (NasdaqGS:ASML) Undervalued Or Is Its Premium Already Priced In?",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-17T17:15:22Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-undervalued-171522397.html"
+      },
+      {
+        "title": "ASML Holding N. V’s (ASML) Edge Lithography Monopoly Continues to Drive Growth",
+        "publisher": "Insider Monkey",
+        "published": "2026-12-17T16:56:01Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-n-v-asml-165601233.html"
+      },
+      {
+        "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
+        "publisher": "TIKR",
+        "published": "2026-12-17T16:42:37Z",
+        "url": "https://www.tikr.com/blog/new-supply-deals-run-to-2031-and-beyond-says-microns-ceo-western-digital-is-hearing-2031-too?ref=yahoofinance&tlnk=yf-261217-7r9hgcjr"
+      },
+      {
+        "title": "ASML (NasdaqGS:ASML) Stock Could Be 27% Overvalued After China Sales Curbs",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-17T16:07:44Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-nasdaqgs-asml-stock-could-160744471.html"
+      },
+      {
+        "title": "The Chip Stocks Set to Benefit From Samsung’s $133 Billion Texas Bet",
+        "publisher": "Barrons.com",
+        "published": "2026-12-17T14:03:00Z",
+        "url": "https://www.barrons.com/articles/chip-stocks-samsung-texas-6c096793?siteid=yhoof2&yptr=yahoo"
+      }
+    ],
+    "2330.TW": [
+      {
+        "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+        "publisher": "Motley Fool",
+        "published": "2026-12-18T11:50:01Z",
+        "url": "https://www.fool.com/coverage/charts/2026/12/18/asml-holding-vs-dell-technologies-which-ai-driven-company-is-seeing-stronger-revenue-trends/"
+      },
+      {
+        "title": "Michael Burry Calls Nvidia “a Contrarian Value Play.” He Just Swapped His Last Puts for Calls",
+        "publisher": "TIKR",
+        "published": "2026-12-18T10:10:44Z",
+        "url": "https://www.tikr.com/blog/michael-burry-calls-nvidia-a-contrarian-value-play-he-just-swapped-his-last-puts-for-calls?ref=yahoofinance&tlnk=yf-261218-8mqxphq7"
+      },
+      {
+        "title": "Jim Cramer: Citi Sees Anthropic at “More Than a Trillion Dollars in Annual Sales” by 2031. It’s Cheaper Than Palantir",
+        "publisher": "TIKR",
+        "published": "2026-12-18T07:09:43Z",
+        "url": "https://www.tikr.com/blog/jim-cramer-citi-sees-anthropic-at-more-than-a-trillion-dollars-in-annual-sales-by-2031-its-cheaper-than-palantir?ref=yahoofinance&tlnk=yf-261218-2r3cwq27"
+      },
+      {
+        "title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea",
+        "publisher": "IntelliNews",
+        "published": "2026-12-18T06:06:17Z",
+        "url": "http://www.intellinews.com/japan-taiwan-pact-sharpens-the-chip-supply-chain-contest-for-south-korea/"
+      },
+      {
+        "title": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
+        "publisher": "Stocktwits",
+        "published": "2026-12-18T05:54:50Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/cNddQcARaPh"
+      },
+      {
+        "title": "Top 5 Debt Free Stocks to Buy for 2027",
+        "publisher": "Insider Monkey",
+        "published": "2026-12-18T01:35:08Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-5-debt-free-stocks-013508325.html"
+      },
+      {
+        "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-17T22:09:24Z",
+        "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html"
+      },
+      {
+        "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
+        "publisher": "Motley Fool",
+        "published": "2026-12-17T20:30:01Z",
+        "url": "https://www.fool.com/investing/2026/12/17/prediction-taiwan-semiconductor-s-stock-will-be-worth-this-much-by-2030/"
+      },
+      {
+        "title": "Taiwan Semi Locks in on Texas County For $22.6 Billion Project",
+        "publisher": "Motley Fool",
+        "published": "2026-12-17T19:34:19Z",
+        "url": "https://www.fool.com/investing/2026/12/17/taiwan-semi-locks-in-on-texas-county-for-226-billion-project/"
+      },
+      {
+        "title": "Lam Research Stocks Climb 5.48% as Texas Mega-Fabs Lift Equipment Outlook",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-17T18:59:03Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-climb-5-185903905.html"
+      }
+    ],
+    "AAPL": [
+      {
+        "title": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-18T12:48:47Z",
+        "url": "https://247wallst.com/investing/2026/12/18/big-tech-relief-rallies-inside-a-selloff-usually-go-one-of-two-ways/"
+      },
+      {
+        "title": "Cloud AI Today - Customer Service Revolution Fueled By AI And Cloud Growth",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-18T12:37:53Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-customer-revolution-123753665.html"
+      },
+      {
+        "title": "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-18T12:12:11Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-36-121211614.html"
+      },
+      {
+        "title": "Stocks rise after AI rally fires up Wall Street",
+        "publisher": "AFP",
+        "published": "2026-12-18T12:09:44Z",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html"
+      },
+      {
+        "title": "Apple Is “a Year Plus Behind” in AI, per Mark Gurman. Its Premium Multiple Doesn’t Leave Room for That",
+        "publisher": "TIKR",
+        "published": "2026-12-18T11:50:24Z",
+        "url": "https://www.tikr.com/blog/apple-is-a-year-plus-behind-in-ai-per-mark-gurman-its-premium-multiple-doesnt-leave-room-for-that?ref=yahoofinance&tlnk=yf-261218-993vm9c9"
+      },
+      {
+        "title": "Forget Sandisk. Micron Has Apple in Its Corner.",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-18T11:42:38Z",
+        "url": "https://247wallst.com/investing/2026/12/18/forget-sandisk-micron-has-apple-in-its-corner/"
+      },
+      {
+        "title": "The stock market just staged a monster rally. Don't believe the hype.",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-18T10:49:26Z",
+        "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html"
+      },
+      {
+        "title": "AI Rebound Lifts Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "published": "2026-12-18T10:48:54Z",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/ai-rebound-lifts-asian-stock-104854526.html"
+      },
+      {
+        "title": "Qualcomm Is the Real Loser in Apple’s $8.5 Billion Micron Deal “For Its Own 5G Modems”",
+        "publisher": "TIKR",
+        "published": "2026-12-18T10:40:56Z",
+        "url": "https://www.tikr.com/blog/qualcomm-is-the-real-loser-in-apples-8-5-billion-micron-deal-for-its-own-5g-modems?ref=yahoofinance&tlnk=yf-261218-94p9v585"
+      },
+      {
+        "title": "Warren Buffett's Successor, Greg Abel, Is Set to Enter 2027 With 47% of Berkshire Hathaway's $338 Billion Portfolio Invested in Just 3 Stocks",
+        "publisher": "Motley Fool",
+        "published": "2026-12-18T10:24:01Z",
+        "url": "https://www.fool.com/investing/2026/12/18/warren-buffett-successor-greg-abel-set-to-enter-2027-with-47-berkshire-hathaway-portfolio-in-3-stocks/"
+      }
+    ],
+    "ROG.SW": [
+      {
+        "title": "Roche gets second European approval for Alzheimer's test",
+        "publisher": "Reuters",
+        "published": "2026-05-12T05:08:01Z",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/roche-gets-second-european-approval-050801544.html"
+      },
+      {
+        "title": "Why The Roche Holding (SWX:ROG) Narrative Is Shifting On Mixed Pipeline Signals And Valuation",
+        "publisher": "Simply Wall St.",
+        "published": "2026-03-22T20:05:09Z",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/why-roche-holding-swx-rog-200509311.html"
+      },
+      {
+        "title": "Recursion Pharmaceuticals Details AI-Driven Drug Pipeline, Sanofi/Roche Milestones, Runway to 2028",
+        "publisher": "MarketBeat",
+        "published": "2026-03-22T05:04:18Z",
+        "url": "https://www.marketbeat.com/instant-alerts/recursion-pharmaceuticals-details-ai-driven-drug-pipeline-sanofiroche-milestones-runway-to-2028-2026-03-22/?utm_source=yahoofinance&utm_medium=yahoofinance"
+      },
+      {
+        "title": "Roche stops work on experimental SMA drug",
+        "publisher": "BioPharma Dive",
+        "published": "2026-03-20T11:52:55Z",
+        "url": "https://www.biopharmadive.com/news/roche-sma-emugrobart-development-genentech-chugai-rare-muscle/815274/"
+      },
+      {
+        "title": "Long-only funds are buying non-US stocks, BofA says",
+        "publisher": "Investing.com",
+        "published": "2026-03-19T15:39:07Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/long-only-funds-buying-non-153907468.html"
+      },
+      {
+        "title": "Can Alnylam's Pipeline Drugs Sustain Long-Term Growth Ahead?",
+        "publisher": "Zacks",
+        "published": "2026-03-19T14:33:00Z",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/alnylams-pipeline-drugs-sustain-long-143300917.html"
+      },
+      {
+        "title": "Analysis-TrumpRx lists many medicines at prices higher than paid in UK",
+        "publisher": "Reuters",
+        "published": "2026-03-18T18:29:21Z",
+        "url": "https://finance.yahoo.com/news/analysis-trumprx-lists-many-medicines-182323975.html"
+      },
+      {
+        "title": "Puma Biotechnology Stock Declines More Than 9% in a Month: Here's Why",
+        "publisher": "Zacks",
+        "published": "2026-03-18T15:28:00Z",
+        "url": "https://finance.yahoo.com/news/puma-biotechnology-stock-declines-more-152800342.html"
+      },
+      {
+        "title": "Roche Boosts AI Infrastructure with Additional Nvidia Chips, Stock Rises",
+        "publisher": "TipRanks",
+        "published": "2026-03-18T11:46:53Z",
+        "url": "https://finance.yahoo.com/news/roche-boosts-ai-infrastructure-additional-114653156.html"
+      },
+      {
+        "title": "Assessing Roche (SWX:ROG) Valuation After Recent Share Price Volatility And Obesity Drug Pipeline Update",
+        "publisher": "Simply Wall St.",
+        "published": "2026-03-17T06:09:10Z",
+        "url": "https://finance.yahoo.com/news/assessing-roche-swx-rog-valuation-060910461.html"
+      }
+    ],
+    "005930.KS": [
+      {
+        "title": "Stocks rise after AI rally fires up Wall Street",
+        "publisher": "AFP",
+        "published": "2026-12-18T12:09:44Z",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html"
+      },
+      {
+        "title": "AI Rebound Lifts Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "published": "2026-12-18T10:48:54Z",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/ai-rebound-lifts-asian-stock-104854526.html"
+      },
+      {
+        "title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea",
+        "publisher": "IntelliNews",
+        "published": "2026-12-18T06:06:17Z",
+        "url": "http://www.intellinews.com/japan-taiwan-pact-sharpens-the-chip-supply-chain-contest-for-south-korea/"
+      },
+      {
+        "title": "Even Big Buybacks Can’t Convince Investors Micron’s Stock Hasn’t Peaked",
+        "publisher": "Barrons.com",
+        "published": "2026-12-17T22:33:00Z",
+        "url": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0?siteid=yhoof2&yptr=yahoo"
+      },
+      {
+        "title": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
+        "publisher": "TIKR",
+        "published": "2026-12-17T19:16:54Z",
+        "url": "https://www.tikr.com/blog/applied-materials-soars-6-lam-research-up-7-as-chip-rally-extends-on-easing-china-trade-fears?ref=yahoofinance&tlnk=yf-261217-chv5r4pj"
+      },
+      {
+        "title": "Lam Research Stocks Climb 5.48% as Texas Mega-Fabs Lift Equipment Outlook",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-17T18:59:03Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/lam-research-stocks-climb-5-185903905.html"
+      },
+      {
+        "title": "Applied Materials Stocks Rise 4.73% as U.S. Fab Wave Builds in Texas",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-17T18:58:59Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-rise-4-185859765.html"
+      },
+      {
+        "title": "Samsung Raises Texas Chip Investment to $133 Billion",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-17T18:47:59Z",
+        "url": "https://finance.yahoo.com/technology/articles/samsung-raises-texas-chip-investment-184759142.html"
+      },
+      {
+        "title": "KLA (KLAC) Stock In Focus As $133 Billion Texas Fab Plan Lifts Demand Outlook",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-17T18:11:01Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/kla-klac-stock-focus-133-181101379.html"
+      },
+      {
+        "title": "ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-17T17:57:20Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-stocks-rise-4-61-175720285.html"
+      }
+    ]
+  }
+}
