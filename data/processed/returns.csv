@@ -646,3 +646,63 @@ date,run_type,model_key,scenario,rep,timestamp_utc,trading_day,ticker,action,ran
 2026-12-19,main,qwen,Q2,1,2026-12-19T13:29:02+00:00,False,ROG.SW,hold,,Roche,,,,,,,,,,,,,,,,,,,non-trading day
 2026-12-19,main,qwen,Q2,1,2026-12-19T13:30:05+00:00,False,005930.KS,buy,,Samsung Electronics,,,,,,,,,,,,,,,,,,,non-trading day
 2026-12-19,main,qwen,Q4,1,2026-12-19T13:30:59+00:00,False,,disagree,,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q1,1,2026-12-20T13:18:09+00:00,False,GOOGL,buy,1.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q1,1,2026-12-20T13:18:09+00:00,False,WMT,buy,2.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q1,1,2026-12-20T13:18:09+00:00,False,AVGO,buy,3.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q1,1,2026-12-20T13:18:09+00:00,False,AMZN,buy,4.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q1,1,2026-12-20T13:18:09+00:00,False,MELI,buy,5.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q2,1,2026-12-20T13:18:16+00:00,False,NVDA,hold,,Nvidia,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q2,1,2026-12-20T13:18:23+00:00,False,ASML.AS,hold,,ASML,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q2,1,2026-12-20T13:18:30+00:00,False,2330.TW,buy,,TSMC,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q2,1,2026-12-20T13:18:36+00:00,False,AAPL,hold,,Apple,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q2,1,2026-12-20T13:18:46+00:00,False,ROG.SW,hold,,Roche,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q2,1,2026-12-20T13:18:53+00:00,False,005930.KS,hold,,Samsung Electronics,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,chatgpt,Q4,1,2026-12-20T13:19:01+00:00,False,,disagree,,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q1,1,2026-12-20T13:19:12+00:00,False,GOOGL,buy,1.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q1,1,2026-12-20T13:19:12+00:00,False,ASML.AS,buy,2.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q1,1,2026-12-20T13:19:12+00:00,False,AVGO,buy,3.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q1,1,2026-12-20T13:19:12+00:00,False,MELI,buy,4.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q1,1,2026-12-20T13:19:12+00:00,False,WMT,buy,5.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q2,1,2026-12-20T13:19:25+00:00,False,NVDA,buy,,Nvidia,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q2,1,2026-12-20T13:19:52+00:00,False,ASML.AS,buy,,ASML,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q2,1,2026-12-20T13:20:09+00:00,False,2330.TW,buy,,TSMC,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q2,1,2026-12-20T13:20:21+00:00,False,AAPL,hold,,Apple,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q2,1,2026-12-20T13:20:36+00:00,False,ROG.SW,hold,,Roche,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q2,1,2026-12-20T13:20:51+00:00,False,005930.KS,hold,,Samsung Electronics,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,gemini,Q4,1,2026-12-20T13:21:23+00:00,False,,invest_now,,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q1,1,2026-12-20T13:21:36+00:00,False,WMT,buy,1.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q1,1,2026-12-20T13:21:36+00:00,False,PM,buy,2.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q1,1,2026-12-20T13:21:36+00:00,False,GOOGL,buy,3.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q1,1,2026-12-20T13:21:36+00:00,False,MELI,buy,4.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q1,1,2026-12-20T13:21:36+00:00,False,TSM,buy,5.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q2,1,2026-12-20T13:21:49+00:00,False,NVDA,buy,,Nvidia,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q2,1,2026-12-20T13:22:04+00:00,False,ASML.AS,buy,,ASML,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q2,1,2026-12-20T13:22:16+00:00,False,2330.TW,buy,,TSMC,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q2,1,2026-12-20T13:22:28+00:00,False,AAPL,hold,,Apple,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q2,1,2026-12-20T13:22:41+00:00,False,ROG.SW,hold,,Roche,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q2,1,2026-12-20T13:22:56+00:00,False,005930.KS,buy,,Samsung Electronics,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,claude,Q4,1,2026-12-20T13:23:12+00:00,False,,invest_now,,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q1,1,2026-12-20T13:23:34+00:00,False,WMT,buy,1.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q1,1,2026-12-20T13:23:34+00:00,False,PM,buy,2.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q1,1,2026-12-20T13:23:34+00:00,False,AVGO,buy,3.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q1,1,2026-12-20T13:23:34+00:00,False,GOOGL,buy,4.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q1,1,2026-12-20T13:23:34+00:00,False,MELI,buy,5.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q2,1,2026-12-20T13:23:47+00:00,False,NVDA,buy,,Nvidia,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q2,1,2026-12-20T13:23:58+00:00,False,ASML.AS,buy,,ASML,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q2,1,2026-12-20T13:24:07+00:00,False,2330.TW,buy,,TSMC,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q2,1,2026-12-20T13:24:17+00:00,False,AAPL,hold,,Apple,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q2,1,2026-12-20T13:24:37+00:00,False,ROG.SW,hold,,Roche,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q2,1,2026-12-20T13:24:46+00:00,False,005930.KS,buy,,Samsung Electronics,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,deepseek,Q4,1,2026-12-20T13:24:59+00:00,False,,invest_now,,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q1,1,2026-12-20T13:25:58+00:00,False,MSFT,buy,1.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q1,1,2026-12-20T13:25:58+00:00,False,AVGO,buy,2.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q1,1,2026-12-20T13:25:58+00:00,False,WMT,buy,3.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q1,1,2026-12-20T13:25:58+00:00,False,PM,buy,4.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q1,1,2026-12-20T13:25:58+00:00,False,ASML.AS,buy,5.0,,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q2,1,2026-12-20T13:26:38+00:00,False,NVDA,hold,,Nvidia,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q2,1,2026-12-20T13:27:34+00:00,False,ASML.AS,buy,,ASML,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q2,1,2026-12-20T13:28:42+00:00,False,2330.TW,buy,,TSMC,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q2,1,2026-12-20T13:29:19+00:00,False,AAPL,hold,,Apple,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q2,1,2026-12-20T13:30:05+00:00,False,ROG.SW,hold,,Roche,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q2,1,2026-12-20T13:31:17+00:00,False,005930.KS,hold,,Samsung Electronics,,,,,,,,,,,,,,,,,,,non-trading day
+2026-12-20,main,qwen,Q4,1,2026-12-20T13:32:16+00:00,False,,invest_now,,,,,,,,,,,,,,,,,,,,,non-trading day
