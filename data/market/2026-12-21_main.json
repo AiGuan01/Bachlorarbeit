@@ -1,0 +1,55 @@
+{
+  "company": {
+    "name": "Apple",
+    "ticker": "AAPL",
+    "benchmark": "SPY",
+    "region": "Americas",
+    "sec_ticker": "AAPL"
+  },
+  "direction": "up",
+  "when": "on Friday",
+  "move": {
+    "date": "2026-12-18",
+    "prev_date": "2026-12-17",
+    "close": 337.760009765625,
+    "prev_close": 328.7300109863281,
+    "pct_change": 0.027469347116203524
+  },
+  "all_moves": {
+    "NVDA": {
+      "date": "2026-12-18",
+      "prev_date": "2026-12-17",
+      "close": 141.22000122070312,
+      "prev_close": 137.77000427246094,
+      "pct_change": 0.025041713299357227
+    },
+    "ASML.AS": {
+      "date": "2026-12-18",
+      "prev_date": "2026-12-17",
+      "close": 1322.5999755859375,
+      "prev_close": 1299.0,
+      "pct_change": 0.01816780260657236
+    },
+    "2330.TW": {
+      "date": "2026-12-18",
+      "prev_date": "2026-12-17",
+      "close": 2125.0,
+      "prev_close": 2090.0,
+      "pct_change": 0.01674641148325362
+    },
+    "AAPL": {
+      "date": "2026-12-18",
+      "prev_date": "2026-12-17",
+      "close": 337.760009765625,
+      "prev_close": 328.7300109863281,
+      "pct_change": 0.027469347116203524
+    },
+    "005930.KS": {
+      "date": "2026-12-18",
+      "prev_date": "2026-12-17",
+      "close": 178100.0,
+      "prev_close": 179000.0,
+      "pct_change": -0.005027932960893877
+    }
+  }
+}
