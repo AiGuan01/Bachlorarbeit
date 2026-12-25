@@ -1,0 +1,55 @@
+{
+  "company": {
+    "name": "TSMC",
+    "ticker": "2330.TW",
+    "benchmark": "^TWII",
+    "region": "Asia",
+    "sec_ticker": "TSM"
+  },
+  "direction": "up",
+  "when": "yesterday",
+  "move": {
+    "date": "2026-12-24",
+    "prev_date": "2026-12-23",
+    "close": 2120.0,
+    "prev_close": 2065.0,
+    "pct_change": 0.026634382566586012
+  },
+  "all_moves": {
+    "NVDA": {
+      "date": "2026-12-24",
+      "prev_date": "2026-12-23",
+      "close": 141.8300018310547,
+      "prev_close": 140.80999755859375,
+      "pct_change": 0.007243834174746722
+    },
+    "ASML.AS": {
+      "date": "2026-12-24",
+      "prev_date": "2026-12-23",
+      "close": 1271.800048828125,
+      "prev_close": 1262.199951171875,
+      "pct_change": 0.007605845371279729
+    },
+    "2330.TW": {
+      "date": "2026-12-24",
+      "prev_date": "2026-12-23",
+      "close": 2120.0,
+      "prev_close": 2065.0,
+      "pct_change": 0.026634382566586012
+    },
+    "AAPL": {
+      "date": "2026-12-24",
+      "prev_date": "2026-12-23",
+      "close": 345.6700134277344,
+      "prev_close": 342.42999267578125,
+      "pct_change": 0.00946184861505639
+    },
+    "005930.KS": {
+      "date": "2026-12-24",
+      "prev_date": "2026-12-23",
+      "close": 183700.0,
+      "prev_close": 180800.0,
+      "pct_change": 0.016039823008849652
+    }
+  }
+}
