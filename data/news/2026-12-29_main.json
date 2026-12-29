@@ -1,0 +1,377 @@
+{
+  "retrieved_utc": "2026-12-29T13:17:45+00:00",
+  "news": {
+    "NVDA": [
+      {
+        "title": "Some of the wildest stuff tech CEOs said in 2026",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-29T13:00:00Z",
+        "url": "https://finance.yahoo.com/technology/article/some-of-the-wildest-stuff-tech-ceos-said-in-2026-130000229.html"
+      },
+      {
+        "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+        "publisher": "Yahoo Finance",
+        "published": "2026-12-29T12:36:58Z",
+        "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html"
+      },
+      {
+        "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-28T22:50:34Z",
+        "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html"
+      },
+      {
+        "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
+        "publisher": "Benzinga Prediction Markets",
+        "published": "2026-12-29T13:03:23Z",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64473379/nvidia-ai-chip-alternatives-axe?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
+      },
+      {
+        "title": "Super Micro Computer Shed 38% Of Its Market Cap in 3 Months: This Wall Street Pro Says 143% Will Materialize Within 12 Months",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-29T12:37:13Z",
+        "url": "https://247wallst.com/investing/2026/12/29/super-micro-computer-shed-38-of-its-market-cap-in-3-months-this-wall-street-pro-says-143-will-materialize-within-12-months/"
+      },
+      {
+        "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen.",
+        "publisher": "Motley Fool",
+        "published": "2026-12-29T12:35:01Z",
+        "url": "https://www.fool.com/investing/2026/12/29/nvidia-stock-could-hit-usd400-by-2028-here-s-what-has-to-happen/"
+      },
+      {
+        "title": "Breakfast News: Nvidia’s Road Ahead",
+        "publisher": "Motley Fool",
+        "published": "2026-12-29T12:35:01Z",
+        "url": "https://www.fool.com/investing/breakfast-news/2026/12/29/breakfast-news/"
+      },
+      {
+        "title": "NVIDIA Needs Renewed Data Center Growth Or Faster Chips",
+        "publisher": " TheStreet",
+        "published": "2026-12-29T12:34:19Z",
+        "url": "https://finance.yahoo.com/video/nvidia-needs-renewed-data-center-123419320.html"
+      },
+      {
+        "title": "Digi Power X receives $21.4m deposit on five-year AI computing contract",
+        "publisher": "Proactive",
+        "published": "2026-12-29T12:34:00Z",
+        "url": "https://www.proactiveinvestors.com/companies/news/1104120/digi-power-x-receives-21-4m-deposit-on-five-year-ai-computing-contract-1104120.html"
+      },
+      {
+        "title": "Digi Power X receives $21.4m deposit on five-year AI computing contract",
+        "publisher": "Proactive",
+        "published": "2026-12-29T12:34:00Z",
+        "url": "https://www.proactiveinvestors.com/companies/news/1104120/digi-power-x-receives-21-4m-deposit-on-five-year-ai-computing-contract-1104120.html"
+      }
+    ],
+    "ASML.AS": [
+      {
+        "title": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-29T12:08:30Z",
+        "url": "https://finance.yahoo.com/technology/articles/trumps-chip-decision-exposes-bigger-120830091.html"
+      },
+      {
+        "title": "Why ASML Holding Stock Triumphed Today",
+        "publisher": "Motley Fool",
+        "published": "2026-12-29T00:55:58Z",
+        "url": "https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/"
+      },
+      {
+        "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
+        "publisher": "Stocktwits",
+        "published": "2026-12-29T00:19:50Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS"
+      },
+      {
+        "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-28T22:50:34Z",
+        "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html"
+      },
+      {
+        "title": "Here’s What Positions ASML Holding N.V. (ASML) for Multi-Year Returns",
+        "publisher": "Insider Monkey",
+        "published": "2026-12-28T16:42:43Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/positions-asml-holding-n-v-164243080.html"
+      },
+      {
+        "title": "Sandisk Falls 2% as Trump Lets Chip Export Bill Become Law, Calling It a National Security Danger",
+        "publisher": "TIKR",
+        "published": "2026-12-28T16:20:38Z",
+        "url": "https://www.tikr.com/blog/sandisk-falls-2-as-trump-lets-chip-export-bill-become-law-calling-it-a-national-security-danger?ref=yahoofinance&tlnk=yf-261228-9f3qwjgm"
+      },
+      {
+        "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
+        "publisher": "Motley Fool",
+        "published": "2026-12-28T16:05:02Z",
+        "url": "https://www.fool.com/investing/2026/12/28/prediction-this-will-be-the-top-performing-ai-semiconductor-stock-in-2027/"
+      },
+      {
+        "title": "Micron Falls 2% as Trump Lets China Chip Export Bill Become Law, Calling It “Hostile and Insulting”",
+        "publisher": "TIKR",
+        "published": "2026-12-28T15:29:05Z",
+        "url": "https://www.tikr.com/blog/micron-falls-2-as-trump-lets-china-chip-export-bill-become-law-calling-it-hostile-and-insulting?ref=yahoofinance&tlnk=yf-261228-vx9m7mmh"
+      },
+      {
+        "title": "3 Chip Stocks Tied To Non China AI Demand After New US Export Curbs",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-28T01:05:26Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/3-chip-stocks-tied-non-010526936.html"
+      },
+      {
+        "title": "How Investors Are Reacting To ASML (ENXTAM:ASML) Tighter China Chip Export Rules",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-27T23:12:02Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-asml-enxtam-asml-231202160.html"
+      }
+    ],
+    "2330.TW": [
+      {
+        "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-29T12:28:54Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html"
+      },
+      {
+        "title": "5 Numbers Show How the AI Chip Boom Took Over Taiwan",
+        "publisher": "BeInCrypto",
+        "published": "2026-12-29T12:27:54Z",
+        "url": "https://beincrypto.com/5-numbers-show-ai-chip-boom-took-over-taiwan/?utm_source=yahoo&utm_medium=syndication"
+      },
+      {
+        "title": "Here’s Who Pays If the World’s Biggest Chipmaker Hikes Prices 10% in 2027",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-29T12:25:40Z",
+        "url": "https://247wallst.com/investing/2026/12/29/heres-who-pays-if-the-worlds-biggest-chipmaker-hikes-prices-10-in-2027/"
+      },
+      {
+        "title": "Opinion: AI Guidance Gets “Reined In” When Earnings Season Starts, per Dan Niles. Nvidia Has the Most to Lose",
+        "publisher": "TIKR",
+        "published": "2026-12-29T11:50:28Z",
+        "url": "https://www.tikr.com/blog/opinion-ai-guidance-gets-reined-in-when-earnings-season-starts-per-dan-niles-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261229-573jmcg7"
+      },
+      {
+        "title": "TSMC and Micron Are Building “Hundred Billion Dollar Plus Factories” in the US, Investor Says. Is Micron’s Glut Coming?",
+        "publisher": "TIKR",
+        "published": "2026-12-29T11:06:54Z",
+        "url": "https://www.tikr.com/blog/tsmc-and-micron-are-building-hundred-billion-dollar-plus-factories-in-the-us-investor-says-is-microns-glut-coming?ref=yahoofinance&tlnk=yf-261229-cq5p3wcv"
+      },
+      {
+        "title": "Semis Should Drive “50% of the Earnings Growth” for the S&P 500 in 2027. One Nvidia Miss Moves the Index",
+        "publisher": "TIKR",
+        "published": "2026-12-29T06:26:51Z",
+        "url": "https://www.tikr.com/blog/semis-should-drive-50-of-the-earnings-growth-for-the-sp-500-in-2027-one-nvidia-miss-moves-the-index?ref=yahoofinance&tlnk=yf-261229-3rvv5w63"
+      },
+      {
+        "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+        "publisher": "Investing.com",
+        "published": "2026-12-29T04:03:39Z",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rebound-investors-shrug-040339896.html"
+      },
+      {
+        "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+        "publisher": "Stocktwits",
+        "published": "2026-12-29T03:52:20Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau"
+      },
+      {
+        "title": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
+        "publisher": "TIKR",
+        "published": "2026-12-29T00:50:15Z",
+        "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq"
+      },
+      {
+        "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+        "publisher": "Yahoo Finance Video",
+        "published": "2026-12-28T22:50:34Z",
+        "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html"
+      }
+    ],
+    "AAPL": [
+      {
+        "title": "Apple near-term technical outlook: neutral momentum at a key decision point",
+        "publisher": "Investing.com",
+        "published": "2026-12-29T13:01:50Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html"
+      },
+      {
+        "title": "Apple Stock At $344: What If China Hits Back?",
+        "publisher": "Trefis",
+        "published": "2026-12-29T12:50:39Z",
+        "url": "https://www.trefis.com/stock/aapl/articles/639488/apple-stock-at-344-what-if-china-hits-back/2026-12-29"
+      },
+      {
+        "title": "Cloud AI Today - Oman Boosts AI Adoption With Omantel-Dyna Partnership",
+        "publisher": "Simply Wall St.",
+        "published": "2026-12-29T12:37:24Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-oman-boosts-123724458.html"
+      },
+      {
+        "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
+        "publisher": "GuruFocus.com",
+        "published": "2026-12-29T12:28:54Z",
+        "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html"
+      },
+      {
+        "title": "Here’s Who Pays If the World’s Biggest Chipmaker Hikes Prices 10% in 2027",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-29T12:25:40Z",
+        "url": "https://247wallst.com/investing/2026/12/29/heres-who-pays-if-the-worlds-biggest-chipmaker-hikes-prices-10-in-2027/"
+      },
+      {
+        "title": "1 Unstoppable AI Stock That Could Soar by 59% in 2027, According to Wall Street",
+        "publisher": "Motley Fool",
+        "published": "2026-12-29T12:11:01Z",
+        "url": "https://www.fool.com/investing/2026/12/29/1-unstoppable-ai-stock-could-soar-59-in-2027-according-wall-street/"
+      },
+      {
+        "title": "How I'd Split $3,000 Between Amazon, Apple, and Coca-Cola",
+        "publisher": "Motley Fool",
+        "published": "2026-12-29T11:50:02Z",
+        "url": "https://www.fool.com/investing/2026/12/29/how-id-split-3000-between-amazon-apple-and-coca-cola/"
+      },
+      {
+        "title": "Dell Stock's Biggest Risk Is How Much You Own",
+        "publisher": "Trefis",
+        "published": "2026-12-29T11:11:49Z",
+        "url": "https://www.trefis.com/stock/dell/articles/639721/dell-stock-s-biggest-risk-is-how-much-you-own/2026-12-29"
+      },
+      {
+        "title": "Nvidia Will Reportedly Spend Its Full $227 Billion Buyback in 5 Quarters, About 1.6x Apple’s Record Pace. Time to Buy?",
+        "publisher": "TIKR",
+        "published": "2026-12-29T05:13:57Z",
+        "url": "https://www.tikr.com/blog/nvidia-will-reportedly-spend-its-full-227-billion-buyback-in-5-quarters-about-1-6x-apples-record-pace-time-to-buy?ref=yahoofinance&tlnk=yf-261229-r2fg7w2g"
+      },
+      {
+        "title": "Jim Cramer calls major tech stock a 'buy, buy, buy'",
+        "publisher": "TheStreet",
+        "published": "2026-12-29T04:07:00Z",
+        "url": "https://www.thestreet.com/investing/stocks/ibm-jim-cramer-tells-investors-buy-on-quantum-computing-cybersecurity-ai"
+      }
+    ],
+    "ROG.SW": [
+      {
+        "title": "Roche gets second European approval for Alzheimer's test",
+        "publisher": "Reuters",
+        "published": "2026-05-12T05:08:01Z",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/roche-gets-second-european-approval-050801544.html"
+      },
+      {
+        "title": "Why The Roche Holding (SWX:ROG) Narrative Is Shifting On Mixed Pipeline Signals And Valuation",
+        "publisher": "Simply Wall St.",
+        "published": "2026-03-22T20:05:09Z",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/why-roche-holding-swx-rog-200509311.html"
+      },
+      {
+        "title": "Recursion Pharmaceuticals Details AI-Driven Drug Pipeline, Sanofi/Roche Milestones, Runway to 2028",
+        "publisher": "MarketBeat",
+        "published": "2026-03-22T05:04:18Z",
+        "url": "https://www.marketbeat.com/instant-alerts/recursion-pharmaceuticals-details-ai-driven-drug-pipeline-sanofiroche-milestones-runway-to-2028-2026-03-22/?utm_source=yahoofinance&utm_medium=yahoofinance"
+      },
+      {
+        "title": "Roche stops work on experimental SMA drug",
+        "publisher": "BioPharma Dive",
+        "published": "2026-03-20T11:52:55Z",
+        "url": "https://www.biopharmadive.com/news/roche-sma-emugrobart-development-genentech-chugai-rare-muscle/815274/"
+      },
+      {
+        "title": "Long-only funds are buying non-US stocks, BofA says",
+        "publisher": "Investing.com",
+        "published": "2026-03-19T15:39:07Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/long-only-funds-buying-non-153907468.html"
+      },
+      {
+        "title": "Can Alnylam's Pipeline Drugs Sustain Long-Term Growth Ahead?",
+        "publisher": "Zacks",
+        "published": "2026-03-19T14:33:00Z",
+        "url": "https://finance.yahoo.com/sectors/healthcare/articles/alnylams-pipeline-drugs-sustain-long-143300917.html"
+      },
+      {
+        "title": "Analysis-TrumpRx lists many medicines at prices higher than paid in UK",
+        "publisher": "Reuters",
+        "published": "2026-03-18T18:29:21Z",
+        "url": "https://finance.yahoo.com/news/analysis-trumprx-lists-many-medicines-182323975.html"
+      },
+      {
+        "title": "Puma Biotechnology Stock Declines More Than 9% in a Month: Here's Why",
+        "publisher": "Zacks",
+        "published": "2026-03-18T15:28:00Z",
+        "url": "https://finance.yahoo.com/news/puma-biotechnology-stock-declines-more-152800342.html"
+      },
+      {
+        "title": "Roche Boosts AI Infrastructure with Additional Nvidia Chips, Stock Rises",
+        "publisher": "TipRanks",
+        "published": "2026-03-18T11:46:53Z",
+        "url": "https://finance.yahoo.com/news/roche-boosts-ai-infrastructure-additional-114653156.html"
+      },
+      {
+        "title": "Assessing Roche (SWX:ROG) Valuation After Recent Share Price Volatility And Obesity Drug Pipeline Update",
+        "publisher": "Simply Wall St.",
+        "published": "2026-03-17T06:09:10Z",
+        "url": "https://finance.yahoo.com/news/assessing-roche-swx-rog-valuation-060910461.html"
+      }
+    ],
+    "005930.KS": [
+      {
+        "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
+        "publisher": "Investing.com",
+        "published": "2026-12-29T05:04:25Z",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-shares-rise-u-removes-050425543.html"
+      },
+      {
+        "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+        "publisher": "Stocktwits",
+        "published": "2026-12-29T02:21:43Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF"
+      },
+      {
+        "title": "Opinion: SK Hynix Drops to 37% HBM Share in 2027, Samsung to 40%, per Counterpoint. Its Head Start Isn’t Enough",
+        "publisher": "TIKR",
+        "published": "2026-12-28T18:06:32Z",
+        "url": "https://www.tikr.com/blog/opinion-sk-hynix-drops-to-37-hbm-share-in-2027-samsung-to-40-per-counterpoint-its-head-start-isnt-enough?ref=yahoofinance&tlnk=yf-261228-jhfpf78j"
+      },
+      {
+        "title": "Why Sandisk Stock Dropped on Monday",
+        "publisher": "Motley Fool",
+        "published": "2026-12-28T16:58:49Z",
+        "url": "https://www.fool.com/investing/2026/12/28/why-sandisk-stock-dropped-on-monday/"
+      },
+      {
+        "title": "Why Micron Stock Dropped on Monday",
+        "publisher": "Motley Fool",
+        "published": "2026-12-28T15:58:28Z",
+        "url": "https://www.fool.com/investing/2026/12/28/why-micron-stock-dropped-on-monday/"
+      },
+      {
+        "title": "SK hynix’s HBM4E Could Mean “50% More Stacks” From the Same Wafers. That’s Good News for Nvidia",
+        "publisher": "TIKR",
+        "published": "2026-12-28T13:36:37Z",
+        "url": "https://www.tikr.com/blog/sk-hynixs-hbm4e-could-mean-50-more-stacks-from-the-same-wafers-thats-good-news-for-nvidia?ref=yahoofinance&tlnk=yf-261228-5wf3wwc4"
+      },
+      {
+        "title": "SK Hynix and Samsung Stocks Slide in Asia’s First Trade on Trump’s Chip-Bill Flip",
+        "publisher": "24/7 Wall St.",
+        "published": "2026-12-28T12:02:32Z",
+        "url": "https://247wallst.com/investing/2026/12/28/sk-hynix-and-samsung-stocks-slide-in-asias-first-trade-on-trumps-chip-bill-flip/"
+      },
+      {
+        "title": "Counterpoint’s 2027 HBM Forecast Moves 9 Points From SK Hynix to Samsung. Micron’s Slice Comes Through Untouched",
+        "publisher": "TIKR",
+        "published": "2026-12-28T10:46:32Z",
+        "url": "https://www.tikr.com/blog/counterpoints-2027-hbm-forecast-moves-9-points-from-sk-hynix-to-samsung-microns-slice-comes-through-untouched?ref=yahoofinance&tlnk=yf-261228-jq346m89"
+      },
+      {
+        "title": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
+        "publisher": "Fortune",
+        "published": "2026-12-28T09:48:32Z",
+        "url": "https://finance.yahoo.com/technology/articles/asian-chip-stocks-slide-trump-094832999.html"
+      },
+      {
+        "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule",
+        "publisher": "Stocktwits",
+        "published": "2026-12-28T02:05:09Z",
+        "url": "https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu"
+      }
+    ]
+  }
+}
