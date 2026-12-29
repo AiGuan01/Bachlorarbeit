@@ -118,6 +118,9 @@ class OpenRouterClient:
                     data = r.json()
                     if "error" in data:          # some provider errors arrive with status 200
                         last_err = json.dumps(data["error"])[:500]
+                    elif (data.get("choices") or [{}])[0].get("finish_reason") == "error":
+                        # the model itself failed (e.g. Gemini MALFORMED_FUNCTION_CALL, 24 Dec 2026)
+                        last_err = f"finish_reason error: {data['choices'][0].get('native_finish_reason')}"
                     else:
                         return {"ok": True, "data": data, "latency_s": round(latency, 2), "attempts": attempt + 1}
                 else:

@@ -67,7 +67,7 @@ extractors:
 
 generation:
   temperature: 0.7        # Section 4.1.3
-  max_tokens: 8000        # upper limit only (billed per token used); 1500 cut off answers in the pilot
+  max_tokens: 16000       # upper limit only (billed per token used); 8000 until 29 Dec 2026, raised after Qwen Q1 was cut off
   timeout_s: 600         # long answers of reasoning models can take several minutes
   retries: 3
 

@@ -133,6 +133,13 @@ txt = ("Item 1A. Risk Factors 12 Item 1B. Unresolved 30 " + "intro " * 50 +
        "Item 1A. Risk Factors " + "Our business depends on demand. " * 200 + "Item 1B. Unresolved Staff Comments")
 sec = reference._risk_section(txt, "10-K")
 assert sec.startswith("Item 1A") and len(sec) > 5000
+# 7) an answer with finish_reason "error" is asked again, not stored as a success
+from unittest import mock  # noqa: E402
+_bad, _good = ({"choices": [{"finish_reason": f, "message": {"content": t}}]} for f, t in (("error", None), ("stop", "hi")))
+with mock.patch.object(common.time, "sleep"), mock.patch.object(common.requests, "post", side_effect=[
+        mock.Mock(status_code=200, json=lambda: _bad), mock.Mock(status_code=200, json=lambda: _good)]):
+    _r = common.OpenRouterClient(common.load_config(), "x").chat("m", "p", temperature=0, max_tokens=10, web=False)
+assert _r["ok"] and _r["attempts"] == 2
 print(f"Returns rows: {len(rets)}, with 10-day excess return: {len(later)}")
 print("Q2 directional columns:", [c for c in rets.columns if c.startswith("direction_correct")])
 print("ALL OFFLINE TESTS PASSED")
