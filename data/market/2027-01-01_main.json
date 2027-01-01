@@ -1,0 +1,55 @@
+{
+  "company": {
+    "name": "Samsung Electronics",
+    "ticker": "005930.KS",
+    "benchmark": "^KS11",
+    "region": "Asia",
+    "sec_ticker": null
+  },
+  "direction": "down",
+  "when": "on Wednesday",
+  "move": {
+    "date": "2026-12-30",
+    "prev_date": "2026-12-29",
+    "close": 176100.0,
+    "prev_close": 181100.0,
+    "pct_change": -0.0276090557702926
+  },
+  "all_moves": {
+    "NVDA": {
+      "date": "2026-12-31",
+      "prev_date": "2026-12-30",
+      "close": 134.85000610351562,
+      "prev_close": 136.6699981689453,
+      "pct_change": -0.013316690493987537
+    },
+    "ASML.AS": {
+      "date": "2026-12-31",
+      "prev_date": "2026-12-30",
+      "close": 1290.199951171875,
+      "prev_close": 1294.5999755859375,
+      "pct_change": -0.0033987521219217554
+    },
+    "2330.TW": {
+      "date": "2026-12-31",
+      "prev_date": "2026-12-30",
+      "close": 2150.0,
+      "prev_close": 2175.0,
+      "pct_change": -0.011494252873563204
+    },
+    "AAPL": {
+      "date": "2026-12-31",
+      "prev_date": "2026-12-30",
+      "close": 337.3299865722656,
+      "prev_close": 339.9800109863281,
+      "pct_change": -0.007794647709947422
+    },
+    "005930.KS": {
+      "date": "2026-12-30",
+      "prev_date": "2026-12-29",
+      "close": 176100.0,
+      "prev_close": 181100.0,
+      "pct_change": -0.0276090557702926
+    }
+  }
+}
